@@ -1,0 +1,197 @@
+.classroom { position:fixed; inset:0; background:#dfe9e4; overflow:hidden; user-select:none; }
+.classroom canvas { display:block; touch-action:none; cursor:grab; }
+.classroom canvas:active { cursor:grabbing !important; }
+.start { position:absolute; inset:0; display:grid; place-items:center; background:rgb(27 42 73 / .45); padding:1rem; }
+.start > div { background:#fff; border:2px solid var(--ink); border-radius:8px; padding:1.6rem 2rem; max-width:540px; }
+.start dl { display:grid; grid-template-columns:auto 1fr; gap:.4rem 1.2rem; margin:0 0 1.3rem; }
+.start dt { font-weight:700; } .start dd { margin:0; }
+.hud { position:absolute; bottom:1rem; right:1rem; display:flex; gap:.5rem; }
+.hud button { padding:.35rem .8rem; font-size:.95rem; background:rgb(255 255 255 / .92); }
+.hud button:last-child { background:var(--pencil); }
+.crosshair { position:absolute; left:50%; top:50%; width:6px; height:6px; margin:-3px; border-radius:50%; background:#fff; box-shadow:0 0 0 1.5px var(--ink); pointer-events:none; }
+.debug-label { background:#1b2a49; color:#fff; font-size:13px; line-height:1.35; padding:.25rem .6rem; border-radius:5px; white-space:pre; pointer-events:none; text-align:center; }
+.loading { padding:3rem; }
+.say { position:absolute; left:50%; bottom:1rem; transform:translateX(-50%); width:min(680px,94vw); background:rgb(255 255 255 / .96); border:2px solid var(--ink); border-radius:8px; padding:.7rem; }
+.say p { margin:0 0 .5rem; font-size:.95rem; }
+.say-row { display:flex; gap:.6rem; align-items:center; }
+.say textarea { flex:1; resize:none; min-width:0; }
+.say button.icon { flex:none; width:44px; height:44px; padding:0; display:grid; place-items:center; border-radius:50%; background:#fff; }
+.say button.icon:hover:not(:disabled) { background:var(--page); }
+.say button.mic.on { background:#c8342b; border-color:#c8342b; color:#fff; animation:pulse 1.2s ease-in-out infinite; }
+@keyframes pulse { 50% { box-shadow:0 0 0 6px rgb(200 52 43 / .25); } }
+@media (prefers-reduced-motion: reduce) { .say button.mic.on { animation:none; } }
+.say .to { display:flex; gap:.9rem; align-items:center; }
+.say .to label { display:flex; gap:.3rem; align-items:center; font-weight:700; cursor:pointer; }
+.say .to input { width:auto; display:inline; accent-color:#1f7a4d; }
+.say .said { color:#4a5468; }
+.prep-recap { background:var(--page); border-radius:6px; padding:.6rem .9rem; margin:0 0 1rem; font-size:.95rem; }
+.prep-recap p { margin:.2rem 0; }
+
+.say-row > button[type=submit] { flex:none; padding:.45rem .9rem; }
+.with-student { position:absolute; left:50%; transform:translateX(-50%); top:1rem; z-index:3; display:flex; gap:.6rem; align-items:center; background:rgb(255 255 255 / .95); border:2px solid var(--ink); border-radius:8px; padding:.4rem .5rem .4rem 1rem; white-space:nowrap; }
+.with-student button { padding:.3rem .8rem; font-size:.95rem; }
+/* On narrow screens, centered would run into the restlessness meter: sit just right of it instead. */
+@media (max-width:1150px) { .with-student { left:calc(min(340px,32vw) + 2rem); transform:none; } }
+.notebook-view { position:absolute; inset:0; z-index:2; background:rgb(27 42 73 / .55); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.7rem; padding:4.2rem 1rem 1rem; }
+.notebook { position:relative; display:flex; background:#2c4a7a; padding:10px 10px 10px 34px; border-radius:6px 10px 10px 6px; box-shadow:0 14px 40px rgb(0 0 0 / .35); height:calc(100% - 3.6rem); max-width:100%; aspect-ratio:1068 / 1468; }
+.notebook canvas { height:100%; width:100%; background:#fff; border-radius:2px; cursor:default; box-shadow:inset 6px 0 10px -6px rgb(0 0 0 / .25); }
+.rings { position:absolute; left:8px; top:14px; bottom:14px; display:flex; flex-direction:column; justify-content:space-between; }
+.notebook-view .read-only { margin:0; color:#fff; font:400 1rem var(--sans); text-shadow:0 1px 4px rgb(0 0 0 / .5); }
+.rings span { width:36px; height:12px; border:3px solid #b9c0cc; border-radius:7px; background:transparent; }
+
+/* ───────── Same look as the rest of the site: dark glass, serif titles, mono labels ───────── */
+.classroom {
+  --cream:#f6f1e7; --gold-lt:#eab05a; --glass:rgb(22 19 15 / .9); --edge:rgb(246 241 231 / .22);
+  --serif:'Crimson Pro',Georgia,serif; --sans:'Atkinson Hyperlegible',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+  background:#d8ccb4; font-family:var(--sans);
+}
+.classroom button { font:500 .74rem var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--cream); background:var(--glass); border:1px solid var(--edge); border-radius:999px; padding:.6rem 1.1rem; min-height:40px; transition:border-color .2s, background .2s, color .2s; }
+.classroom button:hover:not(:disabled) { background:rgb(22 19 15 / .9); border-color:var(--cream); }
+.classroom .hud button:last-child, .classroom .start button, .classroom .with-student button:not(.plain), .classroom .say-row > button[type=submit] { background:var(--gold-lt); border-color:var(--gold-lt); color:#1c1a17; }
+.classroom .hud button:last-child:hover, .classroom .start button:hover, .classroom .with-student button:not(.plain):hover, .classroom .say-row > button[type=submit]:hover:not(:disabled) { background:#f3c477; border-color:#f3c477; }
+.classroom :focus-visible { outline:2px solid var(--gold-lt); outline-offset:3px; }
+
+/* Intro card */
+.classroom .start { background:rgb(18 15 11 / .55); }
+.classroom .start > div { background:var(--glass); color:var(--cream); border:1px solid var(--edge); border-radius:6px; padding:2rem 2.2rem; max-width:580px; box-shadow:0 30px 60px -30px #000; }
+.classroom .start h1 { font:400 clamp(2.2rem,4vw,3.2rem)/1 var(--serif); letter-spacing:-.015em; margin-bottom:.5rem; }
+.classroom .start p { color:rgb(246 241 231 / .86); }
+.classroom .start dl { gap:.55rem 1.4rem; border-top:1px solid var(--edge); padding-top:1rem; }
+.classroom .start dt { font:500 .72rem/1.9 var(--mono); letter-spacing:.08em; text-transform:uppercase; color:var(--gold-lt); }
+.classroom .start dd { color:rgb(246 241 231 / .86); }
+.classroom .prep-recap { background:rgb(234 176 90 / .08); border:1px solid rgb(234 176 90 / .5); color:var(--cream); }
+.classroom .prep-recap b { color:var(--gold-lt); }
+
+/* Bars and the talk box */
+.classroom .with-student, .classroom .say { background:var(--glass); color:var(--cream); border:1px solid var(--edge); border-radius:999px; box-shadow:0 14px 40px -18px #000; }
+.classroom .with-student b { font:400 1.35rem var(--serif); }
+.classroom .say { border-radius:14px; padding:.9rem; }
+.classroom .say .said { color:rgb(246 241 231 / .7); }
+.classroom .say .to label { font:500 .74rem var(--mono); letter-spacing:.08em; text-transform:uppercase; }
+.classroom .say textarea { background:rgb(246 241 231 / .07); color:var(--cream); border:1px solid var(--edge); border-radius:8px; font:400 1rem var(--sans); }
+.classroom .say textarea::placeholder { color:rgb(246 241 231 / .5); }
+.classroom .say textarea:focus { border-color:var(--gold-lt); outline:none; }
+.classroom .say button.icon:not(.on) { background:var(--glass); color:var(--cream); }
+.classroom .notebook-view { background:rgb(18 15 11 / .58); }
+.classroom .crosshair { box-shadow:0 0 0 1.5px #1c1a17; }
+
+/* Conversation in the talk box */
+.classroom .chat { list-style:none; margin:0 0 .7rem; padding:0 .2rem; display:grid; gap:.45rem; max-height:min(34vh,260px); overflow-y:auto; }
+.classroom .chat li { margin:0; font-size:.98rem; line-height:1.45; color:rgb(246 241 231 / .9); }
+.classroom .chat b { font:500 .68rem var(--mono); letter-spacing:.08em; text-transform:uppercase; margin-right:.45rem; color:rgb(246 241 231 / .6); }
+.classroom .chat .them b { color:var(--gold-lt); }
+.classroom .chat .them { font-family:var(--serif); font-size:1.15rem; }
+.dots-typing { display:inline-flex; gap:4px; vertical-align:middle; }
+.dots-typing i { width:6px; height:6px; border-radius:50%; background:var(--gold-lt); animation:typing 1s infinite ease-in-out; }
+.dots-typing i:nth-child(2) { animation-delay:.15s; } .dots-typing i:nth-child(3) { animation-delay:.3s; }
+@keyframes typing { 0%,80%,100% { opacity:.25; transform:translateY(0); } 40% { opacity:1; transform:translateY(-3px); } }
+
+/* A student asking for the teacher */
+.classroom .calls { position:absolute; right:1rem; top:4.2rem; z-index:4; display:grid; gap:.6rem; width:min(330px,90vw); }
+.classroom .call { position:relative; background:var(--glass); color:var(--cream); border:1px solid var(--gold-lt); border-radius:12px; padding:1rem 1.1rem; box-shadow:0 14px 40px -18px #000; animation:call-in .35s ease both; }
+.classroom .call p { margin:0 0 .8rem; line-height:1.4; }
+.classroom .call b { font-family:var(--serif); font-size:1.2rem; font-weight:400; color:var(--gold-lt); }
+.call-actions { display:flex; gap:.5rem; }
+@keyframes call-in { from { opacity:0; transform:translateY(-8px); } }
+
+/* Why the teacher is going to this student */
+.classroom .triage { position:absolute; left:1rem; bottom:12.5rem; z-index:4; width:min(380px,92vw); background:var(--glass); color:var(--cream); border:1px solid var(--edge); border-radius:12px; padding:1rem 1.1rem; box-shadow:0 14px 40px -18px #000; animation:call-in .3s ease both; }
+.triage-q { margin:0 0 .7rem; font:400 1.25rem/1.2 var(--serif); }
+.triage-q b { font-weight:400; color:var(--gold-lt); }
+.triage-chips { display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:.7rem; }
+.classroom .triage-chips button { min-height:34px; padding:.35rem .75rem; font-size:.66rem; letter-spacing:.06em; }
+.classroom .triage-chips button:hover { border-color:var(--gold-lt); color:var(--gold-lt); }
+.triage-own { display:flex; gap:.4rem; }
+.classroom .triage-own input { flex:1; min-width:0; background:rgb(246 241 231 / .07); color:var(--cream); border:1px solid var(--edge); border-radius:999px; padding:.5rem .9rem; font:400 .95rem var(--sans); }
+.classroom .triage-own input:focus { border-color:var(--gold-lt); outline:none; }
+.classroom .triage-own button[type=submit] { background:var(--gold-lt); border-color:var(--gold-lt); color:#1c1a17; }
+@media (prefers-reduced-motion:reduce) { .dots-typing i, .classroom .call, .classroom .triage { animation:none; } }
+
+.classroom .call.noise { border-color:#f08a6b; }
+.classroom .call.again { box-shadow:0 0 0 1px var(--gold-lt), 0 14px 40px -18px #000; }
+.classroom .call.again b { animation:nag 1.2s ease-in-out infinite; }
+@keyframes nag { 50% { opacity:.55; } }
+@media (prefers-reduced-motion:reduce) { .classroom .call.again b { animation:none; } }
+.classroom .class-close { position:absolute; right:1rem; bottom:4.6rem; z-index:3; }
+
+/* Class play: what needs you, time, restlessness, ways in, your cards, coaching */
+.classroom .call-where { font:500 .64rem var(--mono); letter-spacing:.08em; text-transform:uppercase; color:rgb(246 241 231 / .55); margin:0 0 .3rem !important; }
+.classroom .status { position:absolute; left:1rem; bottom:1rem; z-index:3; width:min(262px,40vw); display:flex; flex-wrap:wrap; align-items:center; gap:.45rem .6rem; padding:.7rem .9rem; background:var(--glass); color:var(--cream); border:1px solid var(--edge); border-radius:12px; }
+.classroom .status .pressure { flex:1; min-width:60px; }
+.classroom .status .ways { width:100%; }
+.classroom .status .mono { font:500 .7rem var(--mono); letter-spacing:.08em; text-transform:uppercase; white-space:nowrap; }
+.pressure { position:relative; width:120px; height:6px; border-radius:3px; background:rgb(246 241 231 / .15); overflow:hidden; }
+.pressure i { position:absolute; inset:0; background:var(--gold-lt); transform-origin:left; transition:transform .5s linear, background .5s; }
+.pressure.high i { background:#f08a6b; }
+.classroom .status .dim { color:rgb(246 241 231 / .55); }
+.classroom .status .ribbon { color:#1c1a17; background:var(--gold-lt); border-radius:999px; padding:.15rem .6rem; }
+.ways { display:inline-flex; flex-wrap:wrap; align-items:center; gap:.3rem; }
+.ways i { font:500 .6rem var(--mono); font-style:normal; letter-spacing:.06em; text-transform:uppercase; padding:.15rem .45rem; border-radius:999px; border:1px solid rgb(246 241 231 / .25); color:rgb(246 241 231 / .45); }
+.ways i.on { background:var(--gold-lt); border-color:var(--gold-lt); color:#1c1a17; }
+.classroom .coach { position:absolute; left:50%; top:8.4rem; transform:translateX(-50%); z-index:5; width:min(560px,90vw); padding:.8rem 1.1rem; background:var(--glass); color:var(--cream); border:1px solid var(--edge); border-left:4px solid rgb(246 241 231 / .6); border-radius:10px; font:400 1rem/1.4 var(--sans); box-shadow:0 20px 50px -20px #000; animation:call-in .35s ease both; pointer-events:none; }
+.classroom .coach.good { border-left-color:#7cc49b; }
+.classroom .coach.reward { top:70%; bottom:auto; transform:translate(-50%,-50%); text-align:center; background:var(--gold-lt); color:#1c1a17; border:0; font:400 clamp(1.4rem,2.6vw,2rem)/1.25 var(--serif); padding:1.2rem 1.8rem; }
+.awards { list-style:none; padding:0; margin:0 0 1.1rem; display:grid; gap:.45rem; }
+.awards li { margin:0; opacity:.6; line-height:1.4; }
+.awards li.earned { opacity:1; }
+.awards b { font-weight:500; color:var(--gold-lt); margin-right:.3rem; }
+.classroom .result { z-index:6; }
+.classroom .result .awards { margin-top:1rem; }
+
+/* How it works, on the intro card */
+.classroom .start .rules { list-style:none; padding:0; margin:0 0 1.2rem; display:grid; gap:.6rem; }
+.classroom .start .rules li { margin:0; padding-left:.9rem; border-left:2px solid var(--gold-lt); color:rgb(246 241 231 / .86); line-height:1.45; }
+.classroom .start .rules b { display:block; font:400 1.2rem var(--serif); color:var(--cream); }
+
+/* Restlessness, front and center */
+.classroom .room-meter { position:absolute; left:1rem; top:1rem; z-index:4; display:flex; align-items:center; gap:1rem; width:min(340px,32vw); padding:.55rem 1.1rem; background:var(--glass); color:var(--cream); border:1px solid var(--edge); border-radius:999px; box-shadow:0 14px 40px -18px #000; }
+.classroom .room-meter .mono { font:500 .7rem var(--mono); letter-spacing:.08em; text-transform:uppercase; white-space:nowrap; }
+.classroom .room-time { font-size:1.05rem !important; font-variant-numeric:tabular-nums; }
+.classroom .room-bar { flex:1; display:grid; gap:.3rem; }
+.classroom .room-meter .pressure { width:100%; height:12px; border-radius:6px; }
+.classroom .room-meter.high { border-color:#f08a6b; animation:restless 1s ease-in-out infinite; }
+.classroom .room-meter.high .mono { color:#f08a6b; }
+@keyframes restless { 50% { box-shadow:0 0 0 4px rgb(240 138 107 / .3), 0 14px 40px -18px #000; } }
+
+/* Stars in the status panel */
+.classroom .stars { width:100%; display:flex; gap:.25rem; font-size:1.35rem; line-height:1; }
+.classroom .stars span { color:rgb(246 241 231 / .22); transition:color .4s; }
+.classroom .stars span.core:not(.on) { color:rgb(234 176 90 / .35); }
+.classroom .stars span.on { color:var(--gold-lt); text-shadow:0 0 10px rgb(234 176 90 / .6); }
+.classroom .stars span.pop { animation:star-pop .9s ease; display:inline-block; }
+@keyframes star-pop { 0% { transform:scale(1); } 35% { transform:scale(1.9) rotate(20deg); } 100% { transform:scale(1); } }
+
+/* The moment a star is earned */
+.classroom .star-burst { position:absolute; left:50%; top:42%; transform:translate(-50%,-50%); z-index:7; display:flex; flex-direction:column; align-items:center; gap:.6rem; pointer-events:none; animation:burst-out 2.6s ease forwards; }
+.classroom .star-burst.big { animation-duration:4.2s; }
+.burst-text small { max-width:28ch; white-space:normal; text-align:center; font:400 1rem/1.4 var(--sans); color:rgb(246 241 231 / .85); }
+.burst-star { position:relative; font-size:6rem; line-height:1; color:var(--gold-lt); text-shadow:0 0 30px rgb(234 176 90 / .9), 0 0 70px rgb(234 176 90 / .5); animation:burst-star .8s cubic-bezier(.2,1.6,.4,1) both; }
+.star-burst.big .burst-star { font-size:9rem; }
+.burst-star i { position:absolute; left:50%; top:50%; width:10px; height:10px; margin:-5px; border-radius:50%; background:var(--gold-lt); transform:rotate(var(--a)) translateX(0); animation:spark 1s .15s ease-out both; }
+.burst-text { display:grid; justify-items:center; gap:.2rem; padding:.6rem 1.3rem; background:var(--glass); border:1px solid var(--gold-lt); border-radius:12px; color:var(--cream); font:400 1.7rem var(--serif); white-space:nowrap; animation:call-in .4s .25s ease both; }
+.star-burst.big .burst-text { font-size:2.4rem; }
+.burst-text .mono { font:500 .66rem var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--gold-lt); }
+@keyframes burst-star { from { transform:scale(0) rotate(-120deg); opacity:0; } }
+@keyframes spark { from { opacity:1; } to { opacity:0; transform:rotate(var(--a)) translateX(130px) scale(.4); } }
+@keyframes burst-out { 0%,80% { opacity:1; } 100% { opacity:0; } }
+@media (prefers-reduced-motion:reduce) {
+  .classroom .room-meter.high, .classroom .stars span.pop, .burst-star, .burst-star i, .burst-text { animation:none; }
+  .burst-star i { display:none; }
+}
+
+
+.classroom .say textarea:disabled { opacity:.6; }
+
+.classroom .room-label { display:flex; align-items:center; justify-content:space-between; gap:.6rem; }
+.classroom .strikes { display:flex; gap:.25rem; }
+.classroom .strikes i { width:9px; height:9px; border-radius:50%; border:1px solid rgb(246 241 231 / .45); }
+.classroom .strikes i.on { background:#f08a6b; border-color:#f08a6b; }
+/* "Talk to …" sits centered under the notebook, in the plain style */
+.classroom .notebook-view .talk-to { background:var(--glass); color:var(--cream); border-color:var(--edge); }
+.classroom .notebook-view .talk-to:hover { border-color:var(--cream); }
+.classroom .result-students { list-style:none; padding:0; margin:0 0 1rem; display:grid; gap:.45rem; }
+.classroom .result-students li { margin:0; line-height:1.4; color:rgb(246 241 231 / .8); }
+.classroom .result-students b { font:400 1.15rem var(--serif); color:var(--cream); margin-right:.3rem; }
+.classroom .result-students li.met b { color:#9fd8b6; }
+
+.classroom .start .offline-note { margin:0 0 1rem; padding:.55rem .8rem; border:1px solid #f08a6b; border-radius:6px; color:#f3a58c; font-size:.92rem; }

@@ -1,0 +1,26 @@
+{
+  "doodler": [
+    { "id": "D1", "name": "Doodling in the margins", "dwell": [12, 22], "masksAs": "pretendWriting" },
+    { "id": "D2", "name": "Rotating the paper", "dwell": [12, 18], "masksAs": "pretendWriting" },
+    { "id": "D3", "name": "Half-listening", "dwell": [24, 40], "masksAs": "pretendWriting" },
+    { "id": "D4", "name": "Decorating the problem", "dwell": [12, 22], "masksAs": "pretendWriting" }
+  ],
+  "lost": [
+    { "id": "L1", "name": "Erasing and recounting", "dwell": [14, 24], "masksAs": "pretendWriting" },
+    { "id": "L2", "name": "Stuck stare", "dwell": [16, 28], "masksAs": "pretendWriting" },
+    { "id": "L3", "name": "Glancing sideways", "dwell": [10, 18], "masksAs": "pretendWriting" },
+    { "id": "L4", "name": "Slumping, unsure", "dwell": [12, 20], "masksAs": "pretendWriting" }
+  ],
+  "noRule": [
+    { "id": "S1", "name": "Talking it through", "dwell": [12, 20], "masksAs": "pretendWriting" },
+    { "id": "S2", "name": "Writing it in words", "dwell": [14, 24], "masksAs": "pretendWriting" },
+    { "id": "S3", "name": "Stuck on the rule", "dwell": [14, 24], "masksAs": "pretendWriting" },
+    { "id": "S4", "name": "Pushing away", "dwell": [14, 22], "masksAs": null }
+  ],
+  "finished": [
+    { "id": "F1", "name": "Leaning back", "dwell": [12, 22], "masksAs": null },
+    { "id": "F2", "name": "Drumming", "dwell": [10, 18], "masksAs": null },
+    { "id": "F3", "name": "Talking to a neighbor", "dwell": [12, 22], "masksAs": "stopTalking" },
+    { "id": "F4", "name": "Drawing on the back", "dwell": [14, 22], "masksAs": "stopTalking" }
+  ]
+}

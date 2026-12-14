@@ -1,0 +1,108 @@
+{
+  "_comment": "Distances in meters, times in seconds.",
+  "rows": 4,
+  "columns": 5,
+  "eyeHeight": 1.6,
+  "walkSpeed": 1.45,
+  "glideSpeed": 2.2,
+  "approachPause": 1.1,
+  "fov": {
+    "wide": 65,
+    "focus": 48,
+    "zoomed": 34
+  },
+  "turnSpeed": 1.7,
+  "teacherRadius": 0.2,
+  "maxPitchDownDegrees": 80,
+  "bellSeconds": 480,
+  "proximity": {
+    "enter": 2.0,
+    "leave": 2.4,
+    "maskChance": 0.8,
+    "reactDelay": [
+      0.3,
+      0.8
+    ],
+    "lingerAfterLeaving": [
+      2.5,
+      5
+    ]
+  },
+  "attendSeconds": 2,
+  "driftPull": 0.85,
+  "lateStageAfter": 35,
+  "behaviorsPerStudent": {
+    "min": 2,
+    "max": 3
+  },
+  "driftEssentials": {
+    "_comment": "Behaviors drift relies on, so the random subset always includes one from each group.",
+    "doodler": [
+      [
+        "D1"
+      ],
+      [
+        "D4"
+      ]
+    ],
+    "lost": [
+      [
+        "L1"
+      ],
+      [
+        "L4"
+      ]
+    ],
+    "noRule": [
+      [
+        "S1"
+      ],
+      [
+        "S2",
+        "S3"
+      ],
+      [
+        "S4"
+      ]
+    ],
+    "finished": [
+      [
+        "F1",
+        "F2"
+      ],
+      [
+        "F3"
+      ]
+    ]
+  },
+  "drift": {
+    "doodler": null,
+    "lost": {
+      "to": [
+        "L4"
+      ],
+      "after": [
+        60,
+        90
+      ]
+    },
+    "finished": {
+      "to": [
+        "F3"
+      ],
+      "after": [
+        25,
+        40
+      ]
+    },
+    "noRule": {
+      "to": [
+        "S4"
+      ],
+      "after": [
+        60,
+        90
+      ]
+    }
+  }
+}

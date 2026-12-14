@@ -1,0 +1,123 @@
+[
+  {
+    "id": "done-early",
+    "text": "A student finished early and needs a challenge.",
+    "label": "Finished early",
+    "fromAcross": "Pencil down, turning to talk to a neighbor.",
+    "upClose": "A finished page: a rule, n + 2, and 102 circled.",
+    "who": ["finished"],
+    "nudge": ["harder", "challenge", "squares?", "hexagon", "any (shape|polygon)", "pentagon", "what if", "next", "generali[sz]e", "work backward", "52"],
+    "progress": "Squares? Okay… each new square adds 2 to the outside. So 2n plus 2? *starts writing*"
+  },
+  {
+    "id": "one-rep",
+    "text": "A student is stuck using only one representation.",
+    "label": "Stuck in one representation",
+    "fromAcross": "Writing steadily, then stopping and staring at the same spot.",
+    "upClose": "The same method tried three times, crossed out each time.",
+    "who": ["noRule"],
+    "nudge": ["draw", "picture", "table", "graph", "story", "another way", "different way", "try a", "organi[sz]e", "list"],
+    "progress": "A table? Okay… 1 is 3, 2 is 4, 3 is 5. Oh, it goes up by one.",
+    "freshWay": true
+  },
+  {
+    "id": "every-side",
+    "text": "A student counted every side and got 300.",
+    "label": "Counted every side: 300",
+    "fromAcross": "Erasing, counting the sides again, erasing again.",
+    "upClose": "A table: 1 → 3, 2 → 6, 3 → 9, 100 → 300. Rubbed thin from erasing.",
+    "who": ["lost"],
+    "nudge": ["shared?", "inside", "outside", "overlap", "counted twice", "touch", "middle", "two triangles", "2 triangles", "smaller", "trace", "walk around"],
+    "progress": "Wait… the side in the middle is shared. So two triangles is 4, not 6. Then 300 is too many."
+  },
+  {
+    "id": "drawing",
+    "text": "A student is drawing instead of working on the problem.",
+    "label": "Drawing, not working",
+    "fromAcross": "Head down, hand moving a lot, smiling to themself.",
+    "upClose": "Faces on the triangles, a cat in the margin, no numbers.",
+    "who": ["doodler"],
+    "nudge": ["draw (the|a|them|it)", "your drawing", "picture", "label", "count", "number them", "row of", "use (that|your)", "sketch"],
+    "progress": "I can draw them in a row! *numbers the outside edges* 1, 2, 3, 4, 5… that's 5 for 3 triangles."
+  },
+  {
+    "id": "words-no-rule",
+    "text": "A student describes the pattern in words but can't write a rule.",
+    "label": "Words, no rule",
+    "fromAcross": "Talking to themself, tapping the paper.",
+    "upClose": "\"It goes up by one each time\" written out, no equation.",
+    "who": ["noRule"],
+    "nudge": ["letter", "variable", "\\bn\\b", "symbol", "equation", "rule", "for any", "write (it|that)", "shorthand", "number of triangles"],
+    "progress": "So if n is how many triangles… it's n and then plus something. Plus 2?"
+  },
+  {
+    "id": "is-it-right",
+    "text": "A student keeps asking \"Is this right?\"",
+    "label": "Keeps asking \"Is this right?\"",
+    "fromAcross": "Hand half up, glancing at you every few seconds.",
+    "upClose": "Small, careful numbers, lots of erasing.",
+    "who": ["lost"],
+    "nudge": ["how (do|could|can) you (know|check)", "check", "convince", "test", "prove", "what do you think", "why do you think", "try (it|one)", "small"],
+    "progress": "I could check with 2 triangles… I drew it and it's 4. So my rule works for 2."
+  },
+  {
+    "id": "blank",
+    "text": "A student hasn't written anything.",
+    "label": "Blank page",
+    "fromAcross": "Pencil still, eyes on the board or out the window.",
+    "upClose": "Just their name. Nothing else on the page.",
+    "who": [],
+    "nudge": ["start", "one triangle", "two triangles", "1 triangle", "2 triangles", "first", "notice", "smaller", "draw", "just try", "what do you see"],
+    "progress": "Okay, one triangle is 3… *writes it down* two is… 4?"
+  },
+  {
+    "id": "talking",
+    "text": "Two students are talking while you help someone else.",
+    "label": "Two students talking",
+    "fromAcross": "Two heads turned together, laughing, getting louder.",
+    "upClose": "Both pages stopped at the same line.",
+    "who": "pair",
+    "nudge": ["back to", "focus", "eyes", "voices", "quiet", "work together", "compare", "explain to each other", "show each other"],
+    "progress": "Sorry. *turns back to the paper*"
+  },
+  {
+    "id": "cant-explain",
+    "text": "A student has the right answer but can't explain why.",
+    "label": "Right answer, can't explain",
+    "fromAcross": "Finished, a little bored.",
+    "upClose": "102 written with no work around it.",
+    "who": [],
+    "nudge": ["why", "explain", "how do you know", "convince", "show me", "where does", "the 2", "plus 2"],
+    "progress": "Um… the 2 is the two slanted ends. Everything else is one side per triangle on the top or bottom."
+  },
+  {
+    "id": "not-math-person",
+    "text": "A student says \"I'm just not a math person.\"",
+    "label": "\"Not a math person\"",
+    "fromAcross": "Slumped, arms crossed, pushing the paper away.",
+    "upClose": "One attempt, erased hard enough to tear the paper.",
+    "who": ["lost"],
+    "nudge": ["you can", "together", "let's", "small", "one triangle", "start", "what do you notice", "try", "draw", "story", "good (start|idea|thinking)"],
+    "progress": "Fine… one triangle is 3. That's easy. *pulls the paper back*"
+  },
+  {
+    "id": "not-touching",
+    "text": "A student drew triangles that don't touch.",
+    "label": "Triangles don't touch",
+    "fromAcross": "Drawing carefully, rotating the paper.",
+    "upClose": "Separate triangles with gaps between them, 3 sides each.",
+    "who": [],
+    "nudge": ["shar(e|ing)", "touch", "side by side", "connect", "line(d)? up", "next to", "together", "problem says", "re-?read"],
+    "progress": "Oh, they share a side! So I have to draw them touching. *redraws the row*"
+  },
+  {
+    "id": "out-of-time",
+    "text": "Class is running out of time.",
+    "label": "Running out of time",
+    "fromAcross": "Students glancing at the clock, packing up early.",
+    "upClose": "Pages at every stage: some finished, some barely started.",
+    "who": "class",
+    "nudge": [".+"],
+    "progress": ""
+  }
+]

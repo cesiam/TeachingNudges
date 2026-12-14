@@ -1,0 +1,553 @@
+[
+  {
+    "id": "c01",
+    "situation": "A student finished early and needs a challenge.",
+    "title": "A row of squares",
+    "content": "Now the row is 100 squares, each side 1 unit. What is the perimeter? What is the rule for any number of squares?",
+    "representation": "question",
+    "tags": ["done early", "extension", "challenge", "squares", "finished"],
+    "hidden": { "best_for": ["Dave"], "quality": "strong", "note": "Same structure, new shape. Pushes toward a general rule." }
+  },
+  {
+    "id": "c02",
+    "situation": "A student finished early and needs a challenge.",
+    "title": "Work backward from 52",
+    "content": "A row of triangles has a perimeter of 52. How many triangles are in the row?",
+    "representation": "equation",
+    "tags": ["done early", "bored", "reverse the rule", "solve for n", "challenge"],
+    "hidden": { "best_for": ["Dave"], "quality": "strong", "note": "Running the rule backward checks real understanding." }
+  },
+  {
+    "id": "c03",
+    "situation": "A student finished early and needs a challenge.",
+    "title": "One rule for every shape",
+    "content": "Find one rule that works for a row of any regular shape. Let s be the number of sides.",
+    "representation": "equation",
+    "tags": ["needs a challenge", "generalize", "any polygon", "algebra", "ahead"],
+    "hidden": { "best_for": ["Dave"], "quality": "strong", "note": "The full generalization: (s - 2)n + 2." }
+  },
+  {
+    "id": "c04",
+    "situation": "A student finished early and needs a challenge.",
+    "title": "Try 200 triangles",
+    "content": "Find the perimeter of 200 triangles.",
+    "representation": "question",
+    "tags": ["done early", "more practice", "bigger number"],
+    "hidden": { "best_for": ["Dave"], "quality": "weak", "note": "More of the same. No new thinking for a student who has the rule." }
+  },
+  {
+    "id": "c05",
+    "situation": "A student finished early and needs a challenge.",
+    "title": "Predict the hexagon row",
+    "content": "Picture a row of 100 hexagons that share sides. Predict the perimeter before you draw anything. Then test your prediction on a row of 3 hexagons.",
+    "representation": "drawing",
+    "tags": ["finished first", "bored", "hexagons", "predict and test", "extension"],
+    "hidden": { "best_for": ["Dave"], "quality": "strong", "note": "Prediction first makes them use structure, not counting." }
+  },
+
+  {
+    "id": "c06",
+    "situation": "A student is stuck using only one representation.",
+    "title": "Finish the table",
+    "content": "Number of triangles | Perimeter: 1 | 3, 2 | 4, 3 | __, 4 | __. What happens each time you add a triangle?",
+    "representation": "table",
+    "tags": ["stuck", "one method", "table", "pattern", "try another way"],
+    "hidden": { "best_for": ["Abigail", "Betty"], "quality": "strong", "note": "A table makes the +1 growth visible." }
+  },
+  {
+    "id": "c07",
+    "situation": "A student is stuck using only one representation.",
+    "title": "Plot the points",
+    "content": "Plot the number of triangles against the perimeter for 1 to 5 triangles. What shape do the points make?",
+    "representation": "graph",
+    "tags": ["graph", "stuck", "different representation", "linear", "visual"],
+    "hidden": { "best_for": [], "quality": "okay", "note": "Shows linearity, but plotting takes time away from the structure." }
+  },
+  {
+    "id": "c08",
+    "situation": "A student is stuck using only one representation.",
+    "title": "The ant's walk",
+    "content": "An ant walks along the outside of 3 triangles in a row. Each side is one step. How many steps does it take to get back to where it started?",
+    "representation": "story",
+    "tags": ["story", "stuck", "outside edge", "perimeter meaning", "new way in"],
+    "hidden": { "best_for": ["Betty", "Abigail"], "quality": "strong", "note": "A story makes 'outside only' concrete." }
+  },
+  {
+    "id": "c09",
+    "situation": "A student is stuck using only one representation.",
+    "title": "Build it and trace it",
+    "content": "Use paper triangles or pattern blocks to build rows of 1, 2, and 3 triangles. Run your finger around the outside of each row and count the sides as you go.",
+    "representation": "physical",
+    "tags": ["hands on", "manipulatives", "build it", "stuck", "same method over and over"],
+    "hidden": { "best_for": ["Abigail"], "quality": "strong", "note": "Touch and movement for a student who thinks in pictures." }
+  },
+  {
+    "id": "c10",
+    "situation": "A student is stuck using only one representation.",
+    "title": "The wall builder",
+    "content": "Write a short story about a builder adding triangles to a wall one at a time. What happens to the border of the wall each time a triangle is added?",
+    "representation": "story",
+    "tags": ["writing", "story", "words", "stuck", "change representation"],
+    "hidden": { "best_for": ["Carl"], "quality": "okay", "note": "Plays to a verbal strength, but may stay in words." }
+  },
+
+  {
+    "id": "c11",
+    "situation": "A student counted every side and got 300.",
+    "title": "Color the shared sides",
+    "content": "Draw 3 triangles in a row. Color the sides that two triangles share in red. Count only the sides that are not red.",
+    "representation": "drawing",
+    "tags": ["shared sides", "misconception", "perimeter", "stuck", "300"],
+    "hidden": { "best_for": ["Betty"], "quality": "strong", "note": "Targets the shared-sides misconception." }
+  },
+  {
+    "id": "c12",
+    "situation": "A student counted every side and got 300.",
+    "title": "Test your method on 2",
+    "content": "Use your method for 2 triangles. Do you get the number you count in this drawing?",
+    "representation": "question",
+    "tags": ["check your method", "3 times 100", "wrong answer", "small case", "counted everything"],
+    "hidden": { "best_for": ["Betty"], "quality": "strong", "note": "Lets the student find the contradiction on a small case." }
+  },
+  {
+    "id": "c13",
+    "situation": "A student counted every side and got 300.",
+    "title": "Toothpick row",
+    "content": "Build the row with toothpicks. Then remove every toothpick that is inside the shape. How many are left?",
+    "representation": "physical",
+    "tags": ["toothpicks", "hands on", "inside edges", "shared sides", "build"],
+    "hidden": { "best_for": ["Betty", "Abigail"], "quality": "okay", "note": "Good idea, but needs materials and time." }
+  },
+  {
+    "id": "c14",
+    "situation": "A student counted every side and got 300.",
+    "title": "Inside or outside?",
+    "content": "In your drawing of 3 triangles, how many sides are inside the shape instead of on the outside? Should those sides count when you walk around the edge?",
+    "representation": "question",
+    "tags": ["inside sides", "outside", "perimeter meaning", "multiplied by 3", "misconception"],
+    "hidden": { "best_for": ["Betty"], "quality": "strong", "note": "Separates inside edges from the boundary." }
+  },
+  {
+    "id": "c15",
+    "situation": "A student counted every side and got 300.",
+    "title": "Subtract the doubles",
+    "content": "Each shared side got counted twice. There are 99 shared sides, so take away 2 for each one: 300 minus 2 times 99 is 102.",
+    "representation": "equation",
+    "tags": ["shared sides", "subtract", "300", "fix the count"],
+    "hidden": { "best_for": ["Betty"], "quality": "weak", "note": "Gives the whole answer away." }
+  },
+
+  {
+    "id": "c16",
+    "situation": "A student is drawing instead of working on the problem.",
+    "title": "Trace the outside",
+    "content": "Can you use your drawing to show me 3 triangles in a row? Trace the outside.",
+    "representation": "drawing",
+    "tags": ["doodling", "off task", "drawing", "redirect", "looks busy"],
+    "hidden": { "best_for": ["Abigail"], "quality": "strong", "note": "Turns the drawing habit into the work." }
+  },
+  {
+    "id": "c17",
+    "situation": "A student is drawing instead of working on the problem.",
+    "title": "Fence the flower beds",
+    "content": "Draw the row as a fence around flower beds. How much fence do you need for 10 beds?",
+    "representation": "story",
+    "tags": ["doodles", "context", "fence", "drawing", "engage"],
+    "hidden": { "best_for": ["Abigail"], "quality": "strong", "note": "A picture with a purpose." }
+  },
+  {
+    "id": "c18",
+    "situation": "A student is drawing instead of working on the problem.",
+    "title": "Guess and check me",
+    "content": "Pick any number of triangles and draw them. I'll guess the perimeter, then you check me.",
+    "representation": "drawing",
+    "tags": ["game", "off task", "drawing", "check", "playful"],
+    "hidden": { "best_for": ["Abigail"], "quality": "okay", "note": "Engaging, but the teacher holds the rule." }
+  },
+  {
+    "id": "c19",
+    "situation": "A student is drawing instead of working on the problem.",
+    "title": "Three-panel comic",
+    "content": "Make a 3-panel comic. Panel 1 has 1 triangle, panel 2 has 2 triangles, panel 3 has 3 triangles. In each panel, write how long the border is.",
+    "representation": "story",
+    "tags": ["comic", "doodling", "artistic", "drawing in the margins", "pattern"],
+    "hidden": { "best_for": ["Abigail"], "quality": "strong", "note": "Uses the student's art to build a sequence." }
+  },
+  {
+    "id": "c20",
+    "situation": "A student is drawing instead of working on the problem.",
+    "title": "Put the drawings away",
+    "content": "Put your drawings away for now and start on the problem.",
+    "representation": "classroom-move",
+    "tags": ["off task", "redirect", "focus", "doodling"],
+    "hidden": { "best_for": ["Abigail"], "quality": "weak", "note": "Compliance without a way in." }
+  },
+
+  {
+    "id": "c21",
+    "situation": "A student describes the pattern in words but can't write a rule.",
+    "title": "Words to symbols",
+    "content": "Write the pattern as one sentence. Now replace each word with a number or a symbol.",
+    "representation": "equation",
+    "tags": ["words to algebra", "can't write a rule", "translate", "variables", "explains in words"],
+    "hidden": { "best_for": ["Carl"], "quality": "strong", "note": "A direct bridge from a verbal strength." }
+  },
+  {
+    "id": "c22",
+    "situation": "A student describes the pattern in words but can't write a rule.",
+    "title": "Say it three times",
+    "content": "Say your sentence for 5 triangles, then 10, then 100. What stays the same in what you say?",
+    "representation": "words",
+    "tags": ["pattern in words", "generalize", "what stays the same", "rule", "verbal"],
+    "hidden": { "best_for": ["Carl"], "quality": "strong", "note": "Repeated reasoning reveals the variable." }
+  },
+  {
+    "id": "c23",
+    "situation": "A student describes the pattern in words but can't write a rule.",
+    "title": "Top, bottom, ends",
+    "content": "Count the sides on the top edge, the bottom edge, and the two ends separately. Try it for 4 triangles, then 5.",
+    "representation": "drawing",
+    "tags": ["break it down", "parts", "structure", "no rule yet"],
+    "hidden": { "best_for": ["Carl"], "quality": "okay", "note": "Shows structure, but top and bottom are uneven for odd counts." }
+  },
+  {
+    "id": "c24",
+    "situation": "A student describes the pattern in words but can't write a rule.",
+    "title": "Three-column table",
+    "content": "Make a table with three columns: number of triangles, sides on the top and bottom together, and sides on the ends. Fill it in for 3, 4, and 5 triangles. Which column never changes?",
+    "representation": "table",
+    "tags": ["table", "constant", "organize", "stuck on the rule", "pattern"],
+    "hidden": { "best_for": ["Carl"], "quality": "strong", "note": "Separates the changing part from the constant 2." }
+  },
+  {
+    "id": "c25",
+    "situation": "A student describes the pattern in words but can't write a rule.",
+    "title": "Here are your symbols",
+    "content": "Your words say one side for each triangle, plus 2 for the ends. In symbols that is n + 2.",
+    "representation": "equation",
+    "tags": ["rule", "algebra", "translate"],
+    "hidden": { "best_for": ["Carl"], "quality": "weak", "note": "Does the translation for the student." }
+  },
+
+  {
+    "id": "c26",
+    "situation": "A student keeps asking \"Is this right?\"",
+    "title": "Check it yourself",
+    "content": "How could you check it yourself? Try your answer on a drawing of 3 triangles.",
+    "representation": "drawing",
+    "tags": ["is this right", "needs reassurance", "self check", "confidence", "verify"],
+    "hidden": { "best_for": ["Carl"], "quality": "strong", "note": "Moves authority to the student." }
+  },
+  {
+    "id": "c27",
+    "situation": "A student keeps asking \"Is this right?\"",
+    "title": "Teach it back",
+    "content": "Explain your answer to me as if I were a student who missed class.",
+    "representation": "words",
+    "tags": ["explain", "unsure", "keeps checking", "talk it through"],
+    "hidden": { "best_for": ["Carl"], "quality": "strong", "note": "Explaining builds confidence and exposes gaps." }
+  },
+  {
+    "id": "c28",
+    "situation": "A student keeps asking \"Is this right?\"",
+    "title": "Compare with a neighbor",
+    "content": "Compare your answer with your neighbor's. If they're different, find out why.",
+    "representation": "classroom-move",
+    "tags": ["partner", "compare", "is this right", "peer"],
+    "hidden": { "best_for": [], "quality": "okay", "note": "Can work, but depends on the neighbor." }
+  },
+  {
+    "id": "c29",
+    "situation": "A student keeps asking \"Is this right?\"",
+    "title": "What would convince you?",
+    "content": "What would make you sure? Tell me one test you could do on your answer.",
+    "representation": "question",
+    "tags": ["unsure", "self check", "anxious", "verify", "needs approval"],
+    "hidden": { "best_for": ["Carl"], "quality": "okay", "note": "Good aim, but open-ended for an anxious student." }
+  },
+  {
+    "id": "c30",
+    "situation": "A student keeps asking \"Is this right?\"",
+    "title": "Yes, move on",
+    "content": "Yes, that's right. Go on to the next question.",
+    "representation": "words",
+    "tags": ["reassurance", "is this right", "approval"],
+    "hidden": { "best_for": ["Carl"], "quality": "weak", "note": "Keeps the student dependent on the teacher." }
+  },
+
+  {
+    "id": "c31",
+    "situation": "A student hasn't written anything.",
+    "title": "Notice one thing",
+    "content": "What do you notice about the picture? Tell me one thing, even if it isn't about the answer.",
+    "representation": "question",
+    "tags": ["blank page", "hasn't started", "low floor", "notice", "quiet"],
+    "hidden": { "best_for": ["Betty"], "quality": "strong", "note": "Any answer is a start." }
+  },
+  {
+    "id": "c32",
+    "situation": "A student hasn't written anything.",
+    "title": "Start with one triangle",
+    "content": "Draw 1 triangle and trace the outside. How many sides? Now draw 2.",
+    "representation": "drawing",
+    "tags": ["nothing written", "start small", "stuck", "drawing", "first step"],
+    "hidden": { "best_for": ["Betty"], "quality": "strong", "note": "Smallest possible entry." }
+  },
+  {
+    "id": "c33",
+    "situation": "A student hasn't written anything.",
+    "title": "Show me perimeter",
+    "content": "What does perimeter mean? Show me with your finger on this triangle.",
+    "representation": "physical",
+    "tags": ["perimeter meaning", "vocabulary", "blank page", "erasing"],
+    "hidden": { "best_for": ["Betty"], "quality": "okay", "note": "Useful check, but may feel like a quiz." }
+  },
+  {
+    "id": "c34",
+    "situation": "A student hasn't written anything.",
+    "title": "Paper triangles",
+    "content": "Here are 3 paper triangles. Line them up so they share sides. Then run your finger around the outside.",
+    "representation": "physical",
+    "tags": ["hands on", "hasn't started", "won't ask for help", "manipulatives", "blank"],
+    "hidden": { "best_for": ["Betty"], "quality": "strong", "note": "Something to do with hands, no writing needed yet." }
+  },
+  {
+    "id": "c35",
+    "situation": "A student hasn't written anything.",
+    "title": "Copy what I write",
+    "content": "Let me show you how to do it. Copy down what I write.",
+    "representation": "classroom-move",
+    "tags": ["blank page", "stuck", "model it"],
+    "hidden": { "best_for": ["Betty"], "quality": "weak", "note": "The teacher does all the thinking." }
+  },
+
+  {
+    "id": "c36",
+    "situation": "Two students are talking while you help someone else.",
+    "title": "Where are you on it?",
+    "content": "Tell me where you are on the problem.",
+    "representation": "question",
+    "tags": ["chatting", "off task", "talking to a neighbor", "check in"],
+    "hidden": { "best_for": ["Dave"], "quality": "okay", "note": "Brief check-in. Does not give them anything new." }
+  },
+  {
+    "id": "c37",
+    "situation": "Two students are talking while you help someone else.",
+    "title": "Can it be 51?",
+    "content": "Can a row of squares ever have a perimeter of 51? Agree on an answer together.",
+    "representation": "question",
+    "tags": ["pair challenge", "talking", "distracting others", "squares", "reasoning"],
+    "hidden": { "best_for": ["Dave"], "quality": "strong", "note": "Turns the chat into math talk. 2n + 2 is always even." }
+  },
+  {
+    "id": "c38",
+    "situation": "Two students are talking while you help someone else.",
+    "title": "Finish first",
+    "content": "Finish with your current student first, then go over.",
+    "representation": "classroom-move",
+    "tags": ["noise", "chatting", "priorities", "classroom management"],
+    "hidden": { "best_for": [], "quality": "okay", "note": "Reasonable, but the talking may spread." }
+  },
+  {
+    "id": "c39",
+    "situation": "Two students are talking while you help someone else.",
+    "title": "Explain your partner's way",
+    "content": "Tell me how your partner found the perimeter. Then your partner tells me how you did it.",
+    "representation": "words",
+    "tags": ["partner talk", "social", "chatty", "explain", "on task"],
+    "hidden": { "best_for": ["Dave"], "quality": "strong", "note": "Uses the social energy for explanation." }
+  },
+  {
+    "id": "c40",
+    "situation": "Two students are talking while you help someone else.",
+    "title": "Back to work",
+    "content": "Stop talking and get back to work, please.",
+    "representation": "classroom-move",
+    "tags": ["talking", "behavior", "quiet"],
+    "hidden": { "best_for": ["Dave"], "quality": "weak", "note": "Quiet for a minute, but nothing to work on." }
+  },
+
+  {
+    "id": "c41",
+    "situation": "A student has the right answer but can't explain why.",
+    "title": "Point to the 2",
+    "content": "Your rule adds 2. Point to those 2 sides in your drawing. Why are they always there?",
+    "representation": "drawing",
+    "tags": ["explain why", "justify", "right answer", "the plus 2", "connect"],
+    "hidden": { "best_for": ["Dave"], "quality": "strong", "note": "Connects the symbol to the picture." }
+  },
+  {
+    "id": "c42",
+    "situation": "A student has the right answer but can't explain why.",
+    "title": "Two rules, who is right?",
+    "content": "A classmate says the rule is 3n - 2(n - 1). Your rule is n + 2. Who is right? Show it.",
+    "representation": "equation",
+    "tags": ["equivalent expressions", "algebra", "prove it", "compare rules", "justify"],
+    "hidden": { "best_for": ["Dave"], "quality": "strong", "note": "Both are right. Simplifying shows why." }
+  },
+  {
+    "id": "c43",
+    "situation": "A student has the right answer but can't explain why.",
+    "title": "Where does it cross?",
+    "content": "Without plotting, where does the graph of your rule cross the vertical axis? Does that make sense for triangles?",
+    "representation": "graph",
+    "tags": ["graph", "intercept", "meaning", "explain"],
+    "hidden": { "best_for": ["Dave"], "quality": "okay", "note": "Interesting, but 0 triangles is not a real row." }
+  },
+  {
+    "id": "c44",
+    "situation": "A student has the right answer but can't explain why.",
+    "title": "Straw by straw",
+    "content": "Build 4 triangles with straws. Point to each straw that counts toward the perimeter and say which part of your rule it belongs to.",
+    "representation": "physical",
+    "tags": ["hands on", "can't explain", "justify", "connect rule to picture", "got it right"],
+    "hidden": { "best_for": ["Dave"], "quality": "strong", "note": "Every term of the rule gets a physical meaning." }
+  },
+  {
+    "id": "c45",
+    "situation": "A student has the right answer but can't explain why.",
+    "title": "Add a how column",
+    "content": "Make a table for 1 to 5 triangles. Add a column that shows how you got each number from the picture.",
+    "representation": "table",
+    "tags": ["table", "show your thinking", "explain", "justify"],
+    "hidden": { "best_for": ["Dave"], "quality": "okay", "note": "Helps, but a table can hide the reasoning again." }
+  },
+
+  {
+    "id": "c46",
+    "situation": "A student says \"I'm just not a math person.\"",
+    "title": "You did the hard part",
+    "content": "You described the pattern really clearly in words. That's the hard part. Let's turn it into numbers together.",
+    "representation": "words",
+    "tags": ["not a math person", "confidence", "mindset", "encouragement", "words"],
+    "hidden": { "best_for": ["Carl"], "quality": "strong", "note": "Names a real strength, then builds on it." }
+  },
+  {
+    "id": "c47",
+    "situation": "A student says \"I'm just not a math person.\"",
+    "title": "Make it smaller",
+    "content": "Let's make the problem smaller. How many sides are on the outside of just 2 triangles?",
+    "representation": "question",
+    "tags": ["shrink the problem", "low confidence", "start small", "gives up"],
+    "hidden": { "best_for": ["Betty", "Carl"], "quality": "strong", "note": "A small win rebuilds confidence." }
+  },
+  {
+    "id": "c48",
+    "situation": "A student says \"I'm just not a math person.\"",
+    "title": "Patterns everywhere",
+    "content": "Where else do you see patterns that grow the same amount each time?",
+    "representation": "question",
+    "tags": ["real life", "connections", "math anxiety", "patterns"],
+    "hidden": { "best_for": [], "quality": "okay", "note": "Nice connection, but can drift from the problem." }
+  },
+  {
+    "id": "c49",
+    "situation": "A student says \"I'm just not a math person.\"",
+    "title": "It's a recipe",
+    "content": "Tell me the pattern like a recipe. What do you start with, and what do you add each time?",
+    "representation": "story",
+    "tags": ["hates math", "everyday language", "recipe", "story", "confidence"],
+    "hidden": { "best_for": ["Carl"], "quality": "strong", "note": "Everyday language for a recursive rule." }
+  },
+  {
+    "id": "c50",
+    "situation": "A student says \"I'm just not a math person.\"",
+    "title": "Just copy it",
+    "content": "Don't worry about it. Just copy the rule from the board.",
+    "representation": "words",
+    "tags": ["not a math person", "give up", "shortcut"],
+    "hidden": { "best_for": ["Carl"], "quality": "weak", "note": "Confirms the student's belief." }
+  },
+
+  {
+    "id": "c51",
+    "situation": "A student drew triangles that don't touch.",
+    "title": "Make them touch",
+    "content": "In the problem, the triangles share a side. Can you redraw 3 of them so they touch?",
+    "representation": "drawing",
+    "tags": ["separate triangles", "misread", "share a side", "redraw", "gaps"],
+    "hidden": { "best_for": ["Abigail"], "quality": "strong", "note": "Fixes the picture before the math." }
+  },
+  {
+    "id": "c52",
+    "situation": "A student drew triangles that don't touch.",
+    "title": "Push them together",
+    "content": "How would the perimeter change if your triangles were pushed together?",
+    "representation": "question",
+    "tags": ["apart", "pushed together", "shared sides", "what changes"],
+    "hidden": { "best_for": ["Abigail"], "quality": "strong", "note": "Builds on the student's own drawing." }
+  },
+  {
+    "id": "c53",
+    "situation": "A student drew triangles that don't touch.",
+    "title": "Spot the difference",
+    "content": "Compare your drawing to the one in the problem. What's different?",
+    "representation": "drawing",
+    "tags": ["compare", "misread the problem", "look again"],
+    "hidden": { "best_for": [], "quality": "okay", "note": "Gentle, but may not lead to the shared sides." }
+  },
+  {
+    "id": "c54",
+    "situation": "A student drew triangles that don't touch.",
+    "title": "Slide them in",
+    "content": "Slide these 3 paper triangles together until they share a side. Which edges disappear from the outside?",
+    "representation": "physical",
+    "tags": ["hands on", "slide together", "edges disappear", "separate shapes", "touching"],
+    "hidden": { "best_for": ["Abigail"], "quality": "strong", "note": "Watching edges vanish shows the shared sides." }
+  },
+  {
+    "id": "c55",
+    "situation": "A student drew triangles that don't touch.",
+    "title": "Apart and together tables",
+    "content": "Make two tables, one for triangles that are apart and one for triangles that touch. Fill both in for 1, 2, and 3 triangles.",
+    "representation": "table",
+    "tags": ["table", "compare", "apart vs touching", "organize"],
+    "hidden": { "best_for": ["Abigail"], "quality": "okay", "note": "Clear contrast, but a lot of work for a doodler." }
+  },
+
+  {
+    "id": "c56",
+    "situation": "Class is running out of time.",
+    "title": "Share with someone",
+    "content": "Raise your hand if you have a rule. Share it with someone who doesn't.",
+    "representation": "classroom-move",
+    "tags": ["end of class", "wrap up", "whole class", "peer sharing"],
+    "hidden": { "best_for": [], "quality": "okay", "note": "Spreads the rule, but the strongest students do the thinking." }
+  },
+  {
+    "id": "c57",
+    "situation": "Class is running out of time.",
+    "title": "Exit check",
+    "content": "Write on the board: \"Try your rule on 3 triangles before you leave.\"",
+    "representation": "classroom-move",
+    "tags": ["bell", "exit ticket", "closing", "check"],
+    "hidden": { "best_for": [], "quality": "okay", "note": "Quick self-check for everyone." }
+  },
+  {
+    "id": "c58",
+    "situation": "Class is running out of time.",
+    "title": "Visit the last student",
+    "content": "Go to the student you haven't visited yet, even if only for 30 seconds.",
+    "representation": "classroom-move",
+    "tags": ["time is up", "haven't visited", "equity", "last minutes", "circulate"],
+    "hidden": { "best_for": [], "quality": "strong", "note": "No student should go the whole class without a visit." }
+  },
+  {
+    "id": "c59",
+    "situation": "Class is running out of time.",
+    "title": "Sticky note on the door",
+    "content": "Write your rule on a sticky note and stick it on the door as you leave.",
+    "representation": "words",
+    "tags": ["exit ticket", "end of lesson", "wrap up", "quick"],
+    "hidden": { "best_for": [], "quality": "okay", "note": "Collects evidence of who has a rule." }
+  },
+  {
+    "id": "c60",
+    "situation": "Class is running out of time.",
+    "title": "Give the answer",
+    "content": "The answer is 102. Copy it down before the bell.",
+    "representation": "words",
+    "tags": ["out of time", "answer", "bell"],
+    "hidden": { "best_for": [], "quality": "weak", "note": "Ends the thinking for everyone." }
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "koedinger-aleven-2007",
+    "citation": "Koedinger, K. R., & Aleven, V. (2007). Exploring the assistance dilemma in experiments with Cognitive Tutors. Educational Psychology Review, 19(3), 239–264.",
+    "note": "How much help to give, and when to hold it back, is an open and central question in teaching."
+  },
+  {
+    "id": "wood-1998",
+    "citation": "Wood, T. (1998). Alternative patterns of communication in mathematics classes: Funneling or focusing? In H. Steinbring, M. G. Bartolini Bussi, & A. Sierpinska (Eds.), Language and communication in the mathematics classroom (pp. 167–178). NCTM.",
+    "note": "Funneling leads a student to your answer. Focusing follows the student’s own thinking."
+  },
+  {
+    "id": "herbel-eisenmann-breyfogle-2005",
+    "citation": "Herbel-Eisenmann, B. A., & Breyfogle, M. L. (2005). Questioning our patterns of questioning. Mathematics Teaching in the Middle School, 10(9), 484–489.",
+    "note": "The pattern of your questions matters as much as any single question."
+  },
+  {
+    "id": "wood-bruner-ross-1976",
+    "citation": "Wood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. Journal of Child Psychology and Psychiatry, 17(2), 89–100.",
+    "note": "Scaffolding lets a learner do something they could not yet do alone."
+  },
+  {
+    "id": "kapur-2008",
+    "citation": "Kapur, M. (2008). Productive failure. Cognition and Instruction, 26(3), 379–424.",
+    "note": "Struggling with a problem first can prepare students to learn more from it later."
+  },
+  {
+    "id": "wolff-2016",
+    "citation": "Wolff, C. E., Jarodzka, H., van den Bogert, N., & Boshuizen, H. P. A. (2016). Teacher vision: Expert and novice teachers’ perception of problematic classroom management scenes. Instructional Science, 44(3), 243–265.",
+    "note": "Experts attend to areas of the room that carry information, while novices’ looking is more scattered."
+  },
+  {
+    "id": "wolff-2017",
+    "citation": "Wolff, C. E., Jarodzka, H., & Boshuizen, H. P. A. (2017). See and tell: Differences between expert and novice teachers’ interpretations of problematic classroom management events. Teaching and Teacher Education, 66, 295–308.",
+    "note": "Experts and novices interpret the same classroom events differently."
+  },
+  {
+    "id": "kounin-1970",
+    "citation": "Kounin, J. S. (1970). Discipline and group management in classrooms. Holt, Rinehart & Winston.",
+    "note": "Withitness is awareness of what is happening across the whole room."
+  },
+  {
+    "id": "jacobs-lamb-philipp-2010",
+    "citation": "Jacobs, V. R., Lamb, L. L. C., & Philipp, R. A. (2010). Professional noticing of children’s mathematical thinking. Journal for Research in Mathematics Education, 41(2), 169–202.",
+    "note": "Noticing means attending to a student’s strategy, interpreting it, and deciding how to respond."
+  },
+  {
+    "id": "baker-2010",
+    "citation": "Baker, R. S. J. d., D’Mello, S. K., Rodrigo, M. M. T., & Graesser, A. C. (2010). Better to be frustrated than bored. International Journal of Human-Computer Studies, 68(4), 223–241.",
+    "note": "Boredom tends to persist, so it is worth noticing early."
+  },
+  {
+    "id": "andrade-2010",
+    "citation": "Andrade, J. (2010). What does doodling do? Applied Cognitive Psychology, 24(1), 100–106.",
+    "note": "People who doodled through a dull message remembered more of it."
+  },
+  {
+    "id": "smallwood-schooler-2015",
+    "citation": "Smallwood, J., & Schooler, J. W. (2015). The science of mind wandering: Empirically navigating the stream of consciousness. Annual Review of Psychology, 66, 487–518.",
+    "note": "Attention drifts away from a task even when someone looks settled."
+  },
+  {
+    "id": "reeve-2009",
+    "citation": "Reeve, J. (2009). Why teachers adopt a controlling motivating style toward students and how they can become more autonomy supportive. Educational Psychologist, 44(3), 159–175.",
+    "note": "Offering reasons and real choices supports a student’s own motivation."
+  },
+  {
+    "id": "marsh-1986",
+    "citation": "Marsh, H. W. (1986). Verbal and math self-concepts: An internal/external frame of reference model. American Educational Research Journal, 23(1), 129–149.",
+    "note": "Students judge themselves in one subject partly by comparing it with their other subjects."
+  },
+  {
+    "id": "richland-zur-holyoak-2007",
+    "citation": "Richland, L. E., Zur, O., & Holyoak, K. J. (2007). Cognitive supports for analogies in the mathematics classroom. Science, 316(5828), 1128–1129.",
+    "note": "Comparisons need visible support for students to see how the parts line up."
+  },
+  {
+    "id": "ainsworth-2006",
+    "citation": "Ainsworth, S. (2006). DeFT: A conceptual framework for considering learning with multiple representations. Learning and Instruction, 16(3), 183–198.",
+    "note": "Representations help when they complement or explain one another."
+  },
+  {
+    "id": "grossman-2009",
+    "citation": "Grossman, P., Compton, C., Igra, D., Ronfeldt, M., Shahan, E., & Williamson, P. W. (2009). Teaching practice: A cross-professional perspective. Teachers College Record, 111(9), 2055–2100.",
+    "note": "Approximations of practice let people try real parts of a job with some of the pressure removed."
+  },
+  {
+    "id": "thaler-sunstein-2008",
+    "citation": "Thaler, R. H., & Sunstein, C. R. (2008). Nudge: Improving decisions about health, wealth, and happiness. Yale University Press.",
+    "note": "A nudge shapes how choices are presented without taking choices away."
+  },
+  {
+    "id": "damgaard-nielsen-2018",
+    "citation": "Damgaard, M. T., & Nielsen, H. S. (2018). Nudging in education. Economics of Education Review, 64, 313–342.",
+    "note": "Nudges in education help some students in some situations. Design matters."
+  },
+  {
+    "id": "ellenberg-2014",
+    "citation": "Ellenberg, J. (2014). How not to be wrong: The power of mathematical thinking. Penguin Press.",
+    "note": "Drills matter because there is a game to play."
+  }
+]

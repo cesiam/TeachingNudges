@@ -1,0 +1,203 @@
+{
+  "id": "triangles",
+  "title": "Triangles",
+  "subject": "Middle school math",
+  "subjectShort": "Math",
+  "strategy": {
+    "name": "Multiple representations",
+    "summary": "Use a drawing, a table, a story or another representation to bring students into the problem."
+  },
+  "problem": {
+    "title": "Triangles",
+    "before": "If I line up (sharing one side) 100 regular triangles in a row, what will the perimeter be?",
+    "after": "Can you create a rule for finding the perimeter for any number of triangles?"
+  },
+  "answers": {
+    "at100": 102,
+    "rule": "n + 2",
+    "ruleWithSide": "(n + 2)s",
+    "reasoning": [
+      "3n - 2(n - 1) = n + 2",
+      "Top and bottom together have n sides, plus 2 slanted ends."
+    ]
+  },
+  "extension": {
+    "prompt": "Squares in a row? Hexagons? One rule for any polygon?",
+    "teacherAnswer": "P = (s - 2)n + 2"
+  },
+  "focalStudents": [
+    {
+      "name": "Abigail",
+      "type": "doodler",
+      "misconception": null,
+      "method": "drawing",
+      "need": "drawing",
+      "doing": "is doodling in the margins"
+    },
+    {
+      "name": "Betty",
+      "type": "lost",
+      "misconception": "every-side",
+      "method": "table",
+      "need": "every-side",
+      "doing": "is erasing over and over because she counts every side"
+    },
+    {
+      "name": "Carl",
+      "type": "noRule",
+      "misconception": null,
+      "method": "words",
+      "need": "words-no-rule",
+      "doing": "can describe the pattern in words but can’t turn it into a rule"
+    },
+    {
+      "name": "Dave",
+      "type": "finished",
+      "misconception": null,
+      "method": "story",
+      "need": "done-early",
+      "doing": "finished early and is starting to talk to his neighbor"
+    }
+  ],
+  "representations": [
+    {
+      "id": "drawing",
+      "label": "Drawing",
+      "pattern": "\\bdraw|sketch|picture|diagram|trace|label|number (the|each) (side|edge)"
+    },
+    {
+      "id": "table",
+      "label": "Table",
+      "pattern": "\\btable\\b|\\blist\\b|organi[sz]e|column|chart"
+    },
+    {
+      "id": "graph",
+      "label": "Graph",
+      "pattern": "\\bgraph|\\bplot|points?\\b|\\baxis|\\baxes"
+    },
+    {
+      "id": "equation",
+      "label": "Equation",
+      "pattern": "equation|variable|\\bletter\\b|\\bn\\b|symbol|formula|\\brule\\b"
+    },
+    {
+      "id": "words",
+      "label": "Words",
+      "pattern": "in (your own )?words|explain|describe|say (it|that|why)|tell me (how|why)|convince"
+    },
+    {
+      "id": "story",
+      "label": "Story",
+      "pattern": "story|imagine|pretend|\\bant\\b|walk(s|ing)? around|fence|train"
+    },
+    {
+      "id": "physical",
+      "label": "Objects",
+      "pattern": "blocks?\\b|straws?\\b|toothpicks?|tiles?\\b|cut (them |it )?out|build|paper triangles"
+    }
+  ],
+  "classmateMethods": {
+    "amanda": "",
+    "jackie": ""
+  },
+  "figure": {
+    "count": 5,
+    "fill": "#c9cdd2",
+    "stroke": "#111111",
+    "alt": "Five equilateral triangles in a row, alternating point-up and point-down, forming a trapezoid."
+  },
+  "briefing": {
+    "goal": "In a class of 20, spot four kinds of students and help each find their own way into this problem.",
+    "steps": [
+      "Walk around. Notice what students seem to be doing from a distance.",
+      "Go closer and look at their work. A page can tell a different story.",
+      "Talk with a student and help them through their learning journey."
+    ]
+  },
+  "phases": [
+    {
+      "id": "teach",
+      "title": "Teach",
+      "instruction": "Read the room, then bring students into the problem."
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "every-side",
+      "label": "Counts every side",
+      "description": "3 × 100 = 300."
+    },
+    {
+      "id": "proportional",
+      "label": "Proportional",
+      "description": "5 triangles gives 7, so 100 gives 140."
+    },
+    {
+      "id": "recursive",
+      "label": "Recursive only",
+      "description": "Lists 3, 4, 5, 6 and stalls well before 100."
+    },
+    {
+      "id": "off-by-one",
+      "label": "Off by one",
+      "description": "Gets 101 or 103."
+    }
+  ],
+  "misconceptionsByType": {
+    "doodler": [],
+    "lost": [
+      "every-side"
+    ],
+    "noRule": [],
+    "finished": []
+  },
+  "panels": [
+    {
+      "id": "ladder",
+      "title": "How much help you gave",
+      "text": "Each thing you said, from a light nudge to a full answer."
+    },
+    {
+      "id": "thinking",
+      "title": "Who did the thinking",
+      "text": "How much reasoning came from you and how much came from each student."
+    },
+    {
+      "id": "choices",
+      "title": "The ways in you used",
+      "text": "Whether each one led to real work."
+    },
+    {
+      "id": "fit",
+      "title": "Representation and misconception",
+      "text": "How each way in matched what the student was thinking."
+    },
+    {
+      "id": "autonomy",
+      "title": "How it sounded",
+      "text": "How your words came across to each student."
+    }
+  ],
+  "referenceIds": [
+    "koedinger-aleven-2007",
+    "wood-1998",
+    "herbel-eisenmann-breyfogle-2005",
+    "wood-bruner-ross-1976",
+    "kapur-2008",
+    "wolff-2016",
+    "wolff-2017",
+    "kounin-1970",
+    "jacobs-lamb-philipp-2010",
+    "baker-2010",
+    "andrade-2010",
+    "smallwood-schooler-2015",
+    "reeve-2009",
+    "marsh-1986",
+    "richland-zur-holyoak-2007",
+    "ainsworth-2006",
+    "grossman-2009",
+    "thaler-sunstein-2008",
+    "damgaard-nielsen-2018",
+    "ellenberg-2014"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "seasons",
+  "title": "Seasons",
+  "subject": "Middle school science",
+  "subjectShort": "Science",
+  "strategy": {
+    "name": "Peer pairing",
+    "summary": "Put students in pairs with a task and a material that give both of them something to do."
+  },
+  "problem": { "title": "Seasons", "before": "It is warmer in summer than in winter. Why? Explain what causes the seasons." },
+  "correctExplanation": "Earth's axis is tilted about 23.5 degrees. During a hemisphere's summer, that hemisphere is tilted toward the Sun, so sunlight hits more directly (the same energy is concentrated on a smaller area) and days are longer. Distance is not the cause: Earth is actually closest to the Sun in early January, during Northern Hemisphere winter.",
+  "figure": { "tiltDegrees": 23.5, "alt": "The Sun and Earth, not to scale, with Earth's axis drawn tilted." },
+  "briefing": {
+    "goal": "Pair four students so that everyone has something to explain.",
+    "steps": [
+      "Walk around. Notice what students seem to be doing, then look at their work.",
+      "Make two pairs. Write each pair a short task and choose a material.",
+      "Walk close to listen in. Step into a conversation when it would help."
+    ]
+  },
+  "phases": [
+    { "id": "observe", "title": "Observe", "instruction": "Walk around and read the room." },
+    { "id": "pair", "title": "Pair", "instruction": "Put the four students in two pairs." },
+    { "id": "task", "title": "Design the task", "instruction": "Write a prompt and choose a material for each pair." },
+    { "id": "listen", "title": "Listen in", "instruction": "Walk close to hear a pair. Step in if you want to." }
+  ],
+  "misconceptions": [
+    { "id": "distance", "label": "Distance", "description": "Earth is closer to the Sun in summer." },
+    { "id": "tilt-as-distance", "label": "Tilt as distance", "description": "The tilted half is closer to the Sun." },
+    { "id": "hotter-sun", "label": "Hotter Sun", "description": "The Sun itself gets hotter in summer." },
+    { "id": "day-length", "label": "Only day length", "description": "Only day length matters. Misses the directness of light." }
+  ],
+  "misconceptionsByType": { "doodler": ["tilt-as-distance", "day-length"], "lost": ["distance"], "noRule": ["hotter-sun", "day-length", "tilt-as-distance"], "finished": [] },
+  "panels": [
+    { "id": "pairing", "title": "The pairs you made", "text": "Whether each pairing gave both students something to do." },
+    { "id": "task", "title": "The tasks you designed", "text": "Whether one partner could just tell the answer, and whether the material mattered." },
+    { "id": "thinking", "title": "Who did the thinking", "text": "How the reasoning was shared inside each pair." },
+    { "id": "listening", "title": "Listening in", "text": "When a pair stalled or one partner took over, and when you noticed." },
+    { "id": "ladder", "title": "How much help you gave", "text": "Each time you stepped in, from a light nudge to a full answer." }
+  ],
+  "referenceIds": ["koedinger-aleven-2007","wood-1998","herbel-eisenmann-breyfogle-2005","wood-bruner-ross-1976","kapur-2008","wolff-2016","wolff-2017","kounin-1970","jacobs-lamb-philipp-2010","baker-2010","andrade-2010","smallwood-schooler-2015","reeve-2009","marsh-1986","grossman-2009","thaler-sunstein-2008","damgaard-nielsen-2018","ellenberg-2014"]
+}
