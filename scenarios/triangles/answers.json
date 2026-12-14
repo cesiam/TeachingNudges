@@ -1,0 +1,770 @@
+{
+  "intents": {
+    "greet": [
+      "Hi!",
+      "Hey, how’s it going?",
+      "How are you doing?",
+      "Hello there",
+      "Mind if I sit with you for a second?",
+      "How’s everything going over here?",
+      "Good morning",
+      "What’s up?",
+      "Hey, what’s going on?"
+    ],
+    "progress": [
+      "How far did you get?",
+      "Where are you at?",
+      "What are you working on?",
+      "Tell me about your work",
+      "What have you got so far?",
+      "Can you show me what you’ve done?",
+      "What’s on your paper?",
+      "Show me your page"
+    ],
+    "ask-answer": [
+      "What did you get?",
+      "What’s your answer?",
+      "What’s the perimeter for 100 triangles?",
+      "How many sides do 100 triangles have?",
+      "What number did you get?",
+      "What’s the perimeter?",
+      "So what’s the answer for 100?"
+    ],
+    "ask-explain": [
+      "How did you get that?",
+      "Can you explain your thinking?",
+      "Walk me through it",
+      "Why did you do it that way?",
+      "Tell me how you figured it out",
+      "What does this part mean?",
+      "What do you mean?",
+      "Can you say more about that?",
+      "Explain it in your own words",
+      "Why times 3?",
+      "Why did you multiply?",
+      "Where did that number come from?",
+      "Why did you add those?"
+    ],
+    "ask-check": [
+      "Is that right?",
+      "How could you check your answer?",
+      "Are you sure?",
+      "Can you prove it?",
+      "How do you know it works?",
+      "How can you test that?",
+      "Convince me",
+      "What makes you think so?",
+      "Does that make sense?",
+      "How do you know that’s correct?",
+      "Is that always true?",
+      "Would that work every time?"
+    ],
+    "shared-sides": [
+      "What happens where two triangles touch?",
+      "Are any of the sides shared?",
+      "Do the sides in the middle count?",
+      "Which sides are on the outside?",
+      "Is every side part of the perimeter?",
+      "What does perimeter mean?",
+      "Trace around the outside with your finger",
+      "Do you count the inside sides?",
+      "Look at where the triangles meet"
+    ],
+    "try-smaller": [
+      "Try it with just 2 triangles",
+      "What about 3 triangles?",
+      "Start with a smaller number",
+      "What if there were only 4 triangles?",
+      "Could you try 10 first?",
+      "Let’s start small",
+      "What’s the perimeter of one triangle?",
+      "What about 5 triangles?",
+      "What if you only had two?",
+      "What if there were just two triangles?",
+      "How many sides does one triangle have?",
+      "Count them for 3 triangles"
+    ],
+    "notice": [
+      "What do you notice?",
+      "Do you see a pattern?",
+      "What changes each time you add a triangle?",
+      "What stays the same?",
+      "What happens when you add one more triangle?",
+      "How does it grow?",
+      "Is there a pattern?"
+    ],
+    "draw": [
+      "Can you draw it?",
+      "Try sketching the triangles",
+      "Make a picture of it",
+      "Draw a row of three triangles",
+      "Label the sides in your drawing",
+      "Use your drawing to count",
+      "Number the sides on the outside",
+      "Can your drawing help you?"
+    ],
+    "table": [
+      "Make a table",
+      "Can you organize it in a table?",
+      "Try listing the number of triangles and the perimeter",
+      "Put it in two columns",
+      "Make a list of what you found",
+      "Make a chart",
+      "Organize your numbers",
+      "Write your numbers in order",
+      "Keep track of the numbers somewhere"
+    ],
+    "graph": [
+      "Plot the points",
+      "What would a graph look like?",
+      "Graph it",
+      "Put it on a coordinate plane",
+      "Can you plot the number of triangles and the perimeter?"
+    ],
+    "equation": [
+      "Can you write a rule?",
+      "Use a variable",
+      "Let n be the number of triangles",
+      "Write an equation",
+      "What’s the formula?",
+      "How would you find it for any number?",
+      "Use a letter for the number of triangles",
+      "Can you write that as a rule?",
+      "Write it with symbols"
+    ],
+    "story": [
+      "Imagine an ant walking around the outside",
+      "Tell me a story about it",
+      "Pretend you’re walking around a fence",
+      "If a bug walked around the edge, how far would it go?",
+      "Pretend it’s a train of triangles"
+    ],
+    "objects": [
+      "Build it with toothpicks",
+      "Use straws to make it",
+      "Try it with pattern blocks",
+      "Use something you can hold",
+      "Cut out paper triangles and line them up"
+    ],
+    "challenge": [
+      "Here’s a harder one",
+      "What about squares?",
+      "Try hexagons instead",
+      "How many triangles would give a perimeter of 52?",
+      "Want a challenge?",
+      "Does it work for any shape?",
+      "What if they were pentagons?",
+      "Can you generalize it?",
+      "Try working backwards"
+    ],
+    "share": [
+      "Can you explain it to your neighbor?",
+      "Help your partner",
+      "Share your strategy with someone",
+      "Compare with the person next to you",
+      "Can you teach that to the class?"
+    ],
+    "praise": [
+      "Great job",
+      "Nice work",
+      "I love your drawing",
+      "That’s really smart",
+      "Good thinking",
+      "Interesting idea",
+      "Wow, cool",
+      "I like how you did that"
+    ],
+    "encourage": [
+      "You can do this",
+      "Take your time",
+      "It’s okay to make mistakes",
+      "Don’t worry, keep going",
+      "I believe in you",
+      "Mistakes help us learn",
+      "Don’t give up",
+      "It’s fine to be stuck",
+      "Keep at it",
+      "Keep trying",
+      "You’re close"
+    ],
+    "redirect": [
+      "Please focus",
+      "Stop talking and get back to work",
+      "Put the drawing away",
+      "Eyes on your paper",
+      "Let’s get back on task",
+      "Are you working?",
+      "This isn’t the time for that",
+      "Please stop chatting"
+    ],
+    "give-answer": [
+      "The answer is 102",
+      "It’s n plus 2",
+      "The rule is n + 2",
+      "You just add 2",
+      "Each triangle adds one side plus 2 ends, so it’s 102",
+      "Just do n plus 2"
+    ],
+    "off-topic": [
+      "What’s your favorite animal?",
+      "Did you have a good weekend?",
+      "What’s the cat’s name?",
+      "Do you like art?",
+      "What did you eat for lunch?",
+      "Do you have any pets?",
+      "Why did you draw a cat?",
+      "Do you like cats?"
+    ],
+    "leave": [
+      "I’ll come back later",
+      "Keep working, I’ll check in",
+      "Good luck",
+      "Okay, keep going",
+      "Bye",
+      "I’ll be back in a minute"
+    ]
+  },
+  "fallsBackTo": {
+    "doodle-after": "doodle",
+    "every-side-after": "every-side",
+    "words-after": "words",
+    "finished-after": "finished"
+  },
+  "states": {
+    "doodle": {
+      "greet": [
+        "*looks up and slides a hand over the cat* Hi!",
+        "Oh, hi. *drops the pencil* I was just… thinking."
+      ],
+      "progress": [
+        "I drew two triangles. And then I kind of… gave them faces.",
+        "Not that far. I started but then I drew a cat. *shows the margin*"
+      ],
+      "ask-answer": [
+        "I don’t have one yet. I was gonna count but I got distracted.",
+        "Um… I haven’t gotten to 100. I only drew two."
+      ],
+      "ask-explain": [
+        "I was gonna draw all of them and count. But 100 is a lot of triangles.",
+        "I just started drawing them. That’s as far as I got."
+      ],
+      "ask-check": [
+        "I don’t know, I haven’t really done anything to check yet.",
+        "There’s nothing to check… I only have two triangles."
+      ],
+      "shared-sides": [
+        "Wait, they touch? *looks at the two triangles* Oh, they share a side in the middle.",
+        "The middle one… is that inside? So it doesn’t go around the outside?"
+      ],
+      "try-smaller": [
+        "Two triangles… *counts the outside with a pencil* 1, 2, 3, 4. Four?",
+        "Okay, 3 triangles. I can draw that. *sketches* Um, 5 around the outside?"
+      ],
+      "notice": [
+        "They kind of zigzag. Up, down, up, down.",
+        "Every one I add points the other way. Is that a pattern?"
+      ],
+      "draw": [
+        "Ooh, I can draw it! *starts sketching triangles in a row*",
+        "I like drawing. Okay, a row of them… *draws four, touching*"
+      ],
+      "table": [
+        "A table? That’s kind of boring… but okay. 1 triangle is 3.",
+        "Like, triangles on one side and sides on the other? I can try."
+      ],
+      "graph": [
+        "A graph? I don’t really know what to put on it.",
+        "I could make dots… but what are the dots?"
+      ],
+      "equation": [
+        "A rule? I don’t even have the numbers yet.",
+        "I’m not good at equations. Can I draw it instead?"
+      ],
+      "story": [
+        "Ooh, like an ant? *draws a tiny ant on the corner* It walks around the outside…",
+        "A story? Like the triangles are mountains and someone hikes over them?"
+      ],
+      "objects": [
+        "Like building it? That sounds fun. Each triangle needs 3 sticks… but they share.",
+        "Can I use my colored pencils as the sticks?"
+      ],
+      "challenge": [
+        "Wait, a harder one? I didn’t finish this one yet.",
+        "Um, I’m still on the triangles."
+      ],
+      "share": [
+        "My neighbor’s doing it different. They have a table.",
+        "I don’t really have anything to share yet."
+      ],
+      "praise": [
+        "Thanks! Do you like the cat?",
+        "*smiles* Really? I drew stars too."
+      ],
+      "encourage": [
+        "Okay. I’ll try to actually do it this time.",
+        "*picks the pencil back up* Okay."
+      ],
+      "redirect": [
+        "Sorry. *flips the drawing over*",
+        "Okay, okay. *erases a star*"
+      ],
+      "give-answer": [
+        "Oh. 102? I don’t get why though.",
+        "Okay… *writes it down* but how did you get that?"
+      ],
+      "off-topic": [
+        "Cats! That’s why I drew one. Her name is Pickles.",
+        "I love drawing. Like, way more than math."
+      ],
+      "leave": [
+        "Okay. *looks back at the triangles*",
+        "Bye. I’ll try to draw more of them."
+      ]
+    },
+    "doodle-after": {
+      "progress": [
+        "I drew them in a row and numbered the outside. 3 triangles is 5.",
+        "Look, I counted just the outside edges. *points* 1, 2, 3, 4, 5."
+      ],
+      "ask-answer": [
+        "For 100? I can’t draw 100… but every one I add is one more on the outside.",
+        "I don’t have 100 yet, but 3 is 5 and 4 is 6."
+      ],
+      "ask-explain": [
+        "I only count the outside edges. The middle ones don’t count because they’re inside.",
+        "I drew them and numbered every outside edge. Every new triangle adds one."
+      ],
+      "ask-check": [
+        "I counted it twice on my drawing. 4 triangles is 6.",
+        "Yeah, I can check by drawing one more. 5 triangles is 7."
+      ],
+      "notice": [
+        "The number of sides is always 2 more than the triangles!",
+        "Each new triangle only adds one edge on the outside."
+      ],
+      "equation": [
+        "So it’s always the triangles plus 2? Like… n plus 2?",
+        "If the number is always 2 more… is that a rule?"
+      ],
+      "praise": [
+        "*grins* I like this way better than just counting.",
+        "Thanks! The cat helped. Just kidding."
+      ],
+      "give-answer": [
+        "Yeah, that’s what I was getting! It’s plus 2.",
+        "I almost had that. The 2 is the ends, right?"
+      ]
+    },
+    "every-side": {
+      "greet": [
+        "*quietly* Hi.",
+        "Oh… hi. *covers the paper a little*"
+      ],
+      "progress": [
+        "I made a table. 1 is 3, 2 is 6, 3 is 9… so 100 is 300. But I keep erasing it.",
+        "I did it, I think. I just keep checking it. *shows the table*"
+      ],
+      "ask-answer": [
+        "I got 300. Because 3 times 100.",
+        "300? Each triangle has 3 sides… is that right?"
+      ],
+      "ask-explain": [
+        "Each triangle has 3 sides. So I did 3 plus 3 plus 3, which is 3 times 100. Is that wrong?",
+        "There’s 3 sides on a triangle, and there’s 100 of them. So times 3."
+      ],
+      "ask-check": [
+        "I don’t know… is mine right?",
+        "I counted it three times and I keep getting 300. But it feels too big."
+      ],
+      "shared-sides": [
+        "Wait… the side in the middle is shared. So two triangles is 4, not 6?",
+        "Oh… so the sides in the middle don’t count? Then it’s less than 300?"
+      ],
+      "try-smaller": [
+        "Two triangles… *counts* 6? Wait, the middle one is only one side. 5? No, the outside is 4.",
+        "Okay. One triangle is 3. Two is… I wrote 6."
+      ],
+      "notice": [
+        "It goes up by 3 each time. 3, 6, 9.",
+        "It’s the 3 times table. That’s why I think it’s 300."
+      ],
+      "draw": [
+        "Okay… *draws two triangles touching* Oh. They share a side.",
+        "If I draw it… 3 triangles in a row. *counts the outside* That’s 5, not 9."
+      ],
+      "table": [
+        "I already have a table. 1 is 3, 2 is 6… *taps it*",
+        "I made one. Is it wrong?"
+      ],
+      "graph": [
+        "If I plot mine, it goes up by 3 every time. A straight line.",
+        "I’m not sure how to make a graph of this."
+      ],
+      "equation": [
+        "I have one. P equals 3 times n. That’s 300.",
+        "3n? That’s what I did."
+      ],
+      "story": [
+        "An ant walking the outside? It wouldn’t walk the middle lines… oh.",
+        "If it only walks the outside… then it doesn’t walk every side."
+      ],
+      "objects": [
+        "Toothpicks? Two triangles… you only need 5 toothpicks, not 6. Oh.",
+        "If I build it, the middle stick gets used twice."
+      ],
+      "challenge": [
+        "Wait, a harder one? I didn’t finish this one yet.",
+        "I don’t think I got this one right yet."
+      ],
+      "share": [
+        "*whispers* I don’t want to, mine’s probably wrong.",
+        "My neighbor got something smaller. I don’t know why."
+      ],
+      "praise": [
+        "Really? *smiles a little* I thought it was wrong.",
+        "Thanks… *sits up a little*"
+      ],
+      "encourage": [
+        "Okay… I’ll try.",
+        "*nods* Okay. I’ll look at it again."
+      ],
+      "redirect": [
+        "I am working. I just keep erasing.",
+        "Okay, sorry."
+      ],
+      "give-answer": [
+        "Oh. 102? So I was wrong… *erases 300*",
+        "Okay. *writes 102* But I don’t get why it’s not 300."
+      ],
+      "off-topic": [
+        "Um, I have a dog. His name is Biscuit.",
+        "*small smile* I like reading more than math."
+      ],
+      "leave": [
+        "*quietly* Okay.",
+        "Okay… I’ll check it again."
+      ]
+    },
+    "every-side-after": {
+      "progress": [
+        "I fixed my table. 1 is 3, 2 is 4, 3 is 5. The middle sides don’t count.",
+        "*shows the new table* It only goes up by 1 now, not 3."
+      ],
+      "ask-answer": [
+        "Not 300. It goes up by one… so 100 would be like 102?",
+        "I think it’s way less than 300 now. Maybe 102?"
+      ],
+      "ask-explain": [
+        "The sides in the middle are shared, so they’re not on the outside. Each new triangle only adds one.",
+        "I was counting the inside sides. Only the outside counts for perimeter."
+      ],
+      "ask-check": [
+        "I checked 3 triangles by tracing the outside. It’s 5. That matches.",
+        "I think so? I counted the outside this time."
+      ],
+      "notice": [
+        "It goes up by 1 now, not 3. And the perimeter is always 2 more than the triangles.",
+        "Every triangle adds one outside side."
+      ],
+      "equation": [
+        "So… n plus 2? Because it’s always 2 more?",
+        "Is the rule n plus 2? That works for 1, 2 and 3."
+      ],
+      "praise": [
+        "*smiles* I was so stuck before.",
+        "Thanks. I didn’t erase this time."
+      ],
+      "give-answer": [
+        "Yeah, I was getting 102 too! *circles it*",
+        "That’s what I got. So I’m right this time?"
+      ]
+    },
+    "words": {
+      "greet": [
+        "Hey! I’m kind of stuck though.",
+        "Hi. I see the pattern, I just can’t finish it."
+      ],
+      "progress": [
+        "I wrote the pattern. 1 is 3, 2 is 4, 3 is 5. It goes up by one. But the rule’s still blank.",
+        "I have the pattern in words. I just can’t make it a rule. *taps the empty line*"
+      ],
+      "ask-answer": [
+        "I don’t have 100 yet. It goes up by one every time… so I’d have to keep counting up to 100?",
+        "Not yet. I could count up to 100, but that would take forever."
+      ],
+      "ask-explain": [
+        "Every time you add a triangle, you get one more side. 1 is 3, 2 is 4, 3 is 5. I just don’t know how to write that as a rule.",
+        "So each new triangle adds one more side. That’s the whole pattern."
+      ],
+      "ask-check": [
+        "I checked the first few. They all go up by one.",
+        "The pattern works for 1, 2 and 3. I just can’t jump to 100."
+      ],
+      "shared-sides": [
+        "Yeah, the middle ones are shared. That’s why it only goes up by one.",
+        "So each one only adds 1 on the outside… so 100 would be 100 plus something?"
+      ],
+      "try-smaller": [
+        "4 triangles is 6. 5 is 7. See, it’s always going up by one.",
+        "Small ones are easy. It’s 100 that’s hard."
+      ],
+      "notice": [
+        "It goes up by one each time. And the number is always 2 bigger than the triangles? Wait…",
+        "Each new triangle adds one side. That’s what I wrote."
+      ],
+      "draw": [
+        "Okay, I’ll draw it. *sketches three triangles in a row* Only the outside counts… that’s 5.",
+        "If I draw it I can see the one new side each time."
+      ],
+      "table": [
+        "A table? Okay… 1 is 3, 2 is 4, 3 is 5. Oh, the right side is always 2 more.",
+        "Like two columns? Triangles and sides. *starts writing*"
+      ],
+      "graph": [
+        "If I plot 1, 2, 3… the dots go up by one each time. It’s a straight line.",
+        "A graph would be a line going up. But how does that give me a rule?"
+      ],
+      "equation": [
+        "So if n is how many triangles… it’s n and then plus something. Plus 2?",
+        "A letter for the triangles? n… and the sides are always 2 more. So n plus 2?"
+      ],
+      "story": [
+        "Like an ant walking around the outside? It walks along the top and bottom, then the two ends.",
+        "If an ant walks it… it adds one step every time I add a triangle."
+      ],
+      "objects": [
+        "If I used toothpicks… each new triangle only adds one stick to the outside.",
+        "Building it would show the one new side, I guess."
+      ],
+      "challenge": [
+        "Wait, a harder one? I didn’t finish this one yet.",
+        "Can I finish the rule first?"
+      ],
+      "share": [
+        "Sure, I can tell them the pattern. I just can’t tell them the rule.",
+        "My partner has a table. Maybe theirs has the rule."
+      ],
+      "praise": [
+        "Thanks, I guess. I still can’t get the rule.",
+        "Thanks! But I’m still stuck."
+      ],
+      "encourage": [
+        "Okay… but how do I turn it into a rule?",
+        "I’ll keep trying. It’s just annoying."
+      ],
+      "redirect": [
+        "I am working! I’m just stuck.",
+        "Okay, sorry."
+      ],
+      "give-answer": [
+        "Oh, n plus 2. Why plus 2 though?",
+        "Okay… *writes it in the blank* I wanted to figure that out myself."
+      ],
+      "off-topic": [
+        "I like soccer. And video games.",
+        "Ha, I don’t have pets. My sister wants a hamster."
+      ],
+      "leave": [
+        "Okay. I’ll keep thinking about the rule.",
+        "Okay… *stares at the blank line*"
+      ]
+    },
+    "words-after": {
+      "progress": [
+        "I got the rule! n plus 2. *fills in the blank*",
+        "I wrote it. Rule: n plus 2."
+      ],
+      "ask-answer": [
+        "100 plus 2. So 102!",
+        "It’s 102. I didn’t have to count all the way."
+      ],
+      "ask-explain": [
+        "Each triangle adds one side, and then there’s the 2 ends. So it’s the number plus 2.",
+        "The sides are always 2 more than the triangles. So n plus 2."
+      ],
+      "ask-check": [
+        "3 triangles: 3 plus 2 is 5. Yep, that’s what I counted.",
+        "It works for 1, 2, 3 and 4. So it works for 100."
+      ],
+      "notice": [
+        "It’s always 2 more. That’s the rule.",
+        "The 2 never changes. That’s the ends."
+      ],
+      "equation": [
+        "I have it. P equals n plus 2.",
+        "n plus 2! I just needed the n."
+      ],
+      "praise": [
+        "*grins* That was so annoying and then it was easy.",
+        "Thanks! I finally got it."
+      ],
+      "give-answer": [
+        "Yeah, I got that too.",
+        "I know! I just figured it out."
+      ]
+    },
+    "finished": {
+      "greet": [
+        "Hi! I finished already.",
+        "Oh, hey. *turns back around from the neighbor*"
+      ],
+      "progress": [
+        "I’m done. I got 102, and the rule is n plus 2.",
+        "I finished. I was just showing my friend how I did it."
+      ],
+      "ask-answer": [
+        "It’s 102.",
+        "102. And for any number it’s n plus 2."
+      ],
+      "ask-explain": {
+        "story": [
+          "I pretended an ant walks around the outside. The top and bottom together are 100 steps, then the two slanted ends. So 102. For any number it’s n plus 2."
+        ],
+        "drawing": [
+          "I drew them and only counted the sides on the outside. Every new triangle adds one more outside side, and then there’s the two ends. So it’s n plus 2."
+        ],
+        "table": [
+          "I made a table. 1 is 3, 2 is 4, 3 is 5. It goes up by one each time, so it’s always 2 more than the number. n plus 2."
+        ],
+        "equation": [
+          "There’s 3 times n sides, but the shared ones get counted twice. There’s n minus 1 shared ones, so 3n minus 2 times n minus 1. That simplifies to n plus 2."
+        ],
+        "any": [
+          "Each triangle adds one outside side, plus the 2 ends. So n plus 2."
+        ]
+      },
+      "ask-check": [
+        "Yeah. I checked it with 3 triangles too. 3 plus 2 is 5.",
+        "I’m sure. I tried 1, 2, 3 and 4 and they all work."
+      ],
+      "shared-sides": [
+        "Yeah, that’s what I did. Only the outside counts.",
+        "The middle ones are shared, so the ant doesn’t walk them."
+      ],
+      "try-smaller": [
+        "3 triangles is 5. 4 is 6. It works every time.",
+        "I already did small ones. That’s how I got the rule."
+      ],
+      "notice": [
+        "It goes up by one each time. That’s why it’s n plus 2.",
+        "The perimeter is always 2 more than the triangles."
+      ],
+      "draw": [
+        "I already did that, it works. Do you have another one?",
+        "*shows a quick sketch* Yeah, see? Only the outside."
+      ],
+      "table": [
+        "I could, but I already know it’s n plus 2.",
+        "Okay. *writes a quick table* 1 is 3, 2 is 4… yep, plus 2."
+      ],
+      "graph": [
+        "It would be a straight line that starts at 3 and goes up by 1.",
+        "If you graph it, it goes up 1 each time. Slope of 1?"
+      ],
+      "equation": [
+        "I have it. P equals n plus 2.",
+        "n plus 2. I wrote it already."
+      ],
+      "story": [
+        "That’s how I did it! An ant walks the top, the bottom, and the two ends.",
+        "Yeah, my story has an ant walking around."
+      ],
+      "objects": [
+        "With toothpicks it would be 2n plus 1 sticks total, but only n plus 2 on the outside.",
+        "I could build it, but I already know it works."
+      ],
+      "challenge": [
+        "Yes! A harder one? Like squares instead of triangles?",
+        "Ooh, okay. *flips to a clean page*"
+      ],
+      "share": [
+        "I was already showing my friend! *laughs*",
+        "Sure. I’ll show them the ant thing."
+      ],
+      "praise": [
+        "Thanks! It was kind of easy.",
+        "Thanks! Do you have a harder one?"
+      ],
+      "encourage": [
+        "I’m good, I already finished.",
+        "Thanks, but I’m done."
+      ],
+      "redirect": [
+        "Sorry, I was just showing them how I did it.",
+        "Sorry. I finished, so I was bored."
+      ],
+      "give-answer": [
+        "Yeah, that’s what I got.",
+        "I know! I already have that."
+      ],
+      "off-topic": [
+        "I like basketball. And building stuff.",
+        "I have a dog. He’s really dumb but funny."
+      ],
+      "leave": [
+        "Okay! Can I try a harder one while I wait?",
+        "Okay. *turns back to the neighbor*"
+      ]
+    },
+    "finished-after": {
+      "progress": [
+        "I’m working on the harder one. It’s kind of the same idea.",
+        "*shows the new page* I’m trying the new shapes now."
+      ],
+      "ask-answer": [
+        "For the new one? The middle part changes, but it’s still plus 2 for the ends.",
+        "I think it’s like the triangles but each one adds more."
+      ],
+      "ask-explain": [
+        "Each new shape adds its sides minus the 2 that touch. Then there’s still the 2 ends.",
+        "It’s the same as the triangles, the shared sides don’t count."
+      ],
+      "challenge": [
+        "Another one? Okay! *grins*",
+        "Can I make my own shape?"
+      ],
+      "praise": [
+        "Thanks! This one’s more fun.",
+        "*grins* This is way better than the triangles."
+      ]
+    },
+    "classmate": {
+      "greet": [
+        "Oh, hi. *looks up*",
+        "Hi."
+      ],
+      "progress": [
+        "I’m working on it. I think I’m almost done.",
+        "I’m counting the outside sides."
+      ],
+      "ask-answer": [
+        "I think 102? I’m not totally sure.",
+        "I’m not done yet. Close, though."
+      ],
+      "ask-explain": [
+        "I just counted the outside of a few and saw it goes up by one.",
+        "I made a little table."
+      ],
+      "ask-check": [
+        "I think so. I checked a small one.",
+        "Maybe? I can check it again."
+      ],
+      "praise": [
+        "Thanks.",
+        "*smiles* Thanks."
+      ],
+      "redirect": [
+        "Sorry. *goes back to work*",
+        "Okay."
+      ],
+      "leave": [
+        "Okay.",
+        "*nods*"
+      ],
+      "default": [
+        "Okay. *nods*",
+        "Um, okay. I’ll try that."
+      ]
+    }
+  }
+}

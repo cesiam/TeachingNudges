@@ -18,7 +18,6 @@ import type { PageTextures, Rig } from './rig';
 import { Room } from './Room';
 import { SayBox, type ChatLine } from './SayBox';
 import { askStudent, type Turn } from './replies';
-import behaviorConfig from '../config/behaviors.json';
 import { Student, type SeatedStudent } from './Student';
 import { canvasTexture } from './textures';
 import './classroom.css';
@@ -113,11 +112,6 @@ export function Classroom3D({ scenario, session, log, prep, onEnd }: { scenario:
   const pages = useMemo(() => makePages(scenario, people), [scenario, people]);
   const clock = useMemo(() => ({ t: 0 }), [session]);
   const [started, setStarted] = useState(false);
-  /** Whether students answer with the model. Without it they fall back to scripted lines that don't read what was said. */
-  const [live, setLive] = useState<boolean | null>(null);
-  useEffect(() => {
-    fetch('/api/health').then((r) => r.json()).then((h) => setLive(!!h.modelConfigured)).catch(() => setLive(false));
-  }, []);
   const [focused, setFocused] = useState<number | null>(null);
   const [looking, setLooking] = useState<number | null>(null);
   const [debug, setDebug] = useState(false);
@@ -133,14 +127,6 @@ export function Classroom3D({ scenario, session, log, prep, onEnd }: { scenario:
   const chat = useRef<{ id: number; seats: number[]; seat: number | null; text: string }[]>([]);
   const [, setChatVersion] = useState(0);
   const [waiting, setWaiting] = useState<number[]>([]);
-  const problemText = [scenario.problem.before, scenario.problem.after].filter(Boolean).join(' ');
-  const personaFor = (seat: number) => {
-    const f = people[seat].focal;
-    if (!f) return 'You are a classmate who is quietly working on the problem and doing fine. You are polite and brief, and a little surprised the teacher stopped at your desk.';
-    const doing = behaviorConfig[f.student.type].find((b) => b.id === f.behavior)?.name;
-    const notes = scenario.personaNotes?.(f.student.type, f.student.misconceptionId, f.student.method) ?? '';
-    return `${notes}${doing ? `\nWhat you were doing when the teacher came over: ${doing.toLowerCase()}.` : ''}`;
-  };
   const historyFor = (seat: number): Turn[] => chat.current
     .filter((l) => l.seat === seat || (l.seat === null && l.seats.includes(seat)))
     .map((l) => ({ speaker: l.seat === null ? 'teacher' : 'student', text: l.text }));
@@ -171,8 +157,8 @@ export function Classroom3D({ scenario, session, log, prep, onEnd }: { scenario:
       const f = people[seat].focal!;
       setClassWaiting((w) => [...w, seat]);
       void askStudent({
-        name: people[seat].name, type: f.student.type, persona: personaFor(seat), problem: problemText,
-        history: historyFor(seat), said: `(The teacher says this to the whole class, not just you.) ${text}`, with: ['the whole class'],
+        scenario: scenario.id, type: f.student.type, student: f.student, progressed: progressedFor(seat),
+        history: historyFor(seat), said: text,
       }, scenario.fallbackReply ? (said, turn) => scenario.fallbackReply!(f.student, said, turn) : undefined).then(({ text: reply, scripted }) => {
         chat.current.push({ id: chat.current.length, seats: [CLASS], seat, text: reply });
         log.add({ kind: 'turn', studentId: idOf(seat), name: people[seat].name, speaker: 'student', text: reply, with: ['the whole class'], ...(scripted ? { nonverbal: 'scripted' } : {}) });
@@ -317,6 +303,8 @@ export function Classroom3D({ scenario, session, log, prep, onEnd }: { scenario:
   const addressed = useRef<number[]>([]);
   const talkingTo = (seat: number) => (teacher.focused !== null && teacher.looking === null && (seat === teacher.focused || addressed.current.includes(seat)) ? teacher.pos : null);
   const idOf = (seat: number) => people[seat].focal?.student.id ?? `seat-${seat + 1}`;
+  /** Whether a need of this student's has been met, so they answer from where they've got to. */
+  const progressedFor = (seat: number) => moments.some((m, i) => statusRef.current[i] === 'met' && m.situation.who !== 'class' && m.seat === seat);
   /** The need this student has, if any: one already showing, or else their next one, which talking to them brings out early. */
   const needOf = (seat: number) => {
     const theirs = (m: (typeof moments)[number]) => m.situation.who !== 'class' && m.seat !== null && (m.seat === seat || (m.situation.who === 'pair' && neighborSeat(m.seat) === seat));
@@ -343,12 +331,13 @@ export function Classroom3D({ scenario, session, log, prep, onEnd }: { scenario:
     const situation = need >= 0 ? moments[need].situation : null;
     const method = f?.student.method ?? null;
     const { offered, lands, blocked } = judgeNudge({ situation, text, method, reps, givesAnswer });
-    void askStudent({
-      name: people[seat].name, type: f?.student.type ?? null, persona: personaFor(seat), problem: problemText,
-      history, said: text, need: situation?.text,
-    }, (said, turn) => (lands && situation?.progress ? (scenario.progressReply?.(situation.id, said, situation.progress) ?? situation.progress) : f && scenario.fallbackReply ? scenario.fallbackReply(f.student, said, turn) : 'Okay.')).then(({ text: reply, scripted, progress }) => {
-      // The model judges whether the nudge helped when it can; otherwise the nudge patterns do.
-      const moved = !!situation && !blocked && (scripted || progress === undefined ? lands : progress);
+    // A nudge that lands gets the student's step forward, following the way in offered. Anything else is answered from the bank.
+    const stepForward = lands && situation?.progress ? (scenario.progressReply?.(situation.id, text, situation.progress) ?? situation.progress) : null;
+    const reply = stepForward ? Promise.resolve({ text: stepForward, scripted: false }) : askStudent({
+      scenario: scenario.id, type: f?.student.type ?? null, student: f?.student ?? null, progressed: progressedFor(seat), history, said: text,
+    }, (said, turn) => (f && scenario.fallbackReply ? scenario.fallbackReply(f.student, said, turn) : 'Okay.'));
+    void reply.then(({ text: reply, scripted }) => {
+      const moved = !!situation && !blocked && lands;
       if (moved) {
         const studentIds = moments[need].situation.who === 'pair' ? [moments[need].seat!, neighborSeat(moments[need].seat!)].flatMap((x) => (people[x]?.focal ? [people[x].focal!.student.id] : [])) : [idOf(seat)];
         meet(need, 'nudge', studentIds, offered[0] ?? null);
@@ -501,7 +490,6 @@ export function Classroom3D({ scenario, session, log, prep, onEnd }: { scenario:
               <dt>Talk</dt><dd>Press “Talk to”, then type or speak.</dd>
               <dt>Leave</dt><dd>Press “Back to walking”.</dd>
             </dl>
-            {live === false && <p className="offline-note">No AI key is set, so students will answer with scripted lines that don’t read what you say.</p>}
             <button onClick={() => { setStarted(true); }}>Walk in</button>
           </div>
         </div>

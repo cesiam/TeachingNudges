@@ -5,15 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently -k -n client,server \"vite\" \"tsx watch server/index.ts\"",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/fetch-model.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "playtest": "node scripts/playtest.mjs",
     "complete": "node scripts/complete.mjs",
-    "start": "NODE_ENV=production tsx server/index.ts"
+    "start": "NODE_ENV=production tsx server/index.ts",
+    "fetch-model": "node scripts/fetch-model.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.16.0",
     "@fontsource/andika": "^5.3.0",
     "@fontsource/atkinson-hyperlegible": "^5.3.0",
     "@fontsource/clicker-script": "^5.3.0",
@@ -21,6 +21,7 @@
     "@fontsource/ibm-plex-mono": "^5.3.0",
     "@fontsource/patrick-hand": "^5.3.0",
     "@fontsource/playfair-display": "^5.3.0",
+    "@huggingface/transformers": "^4.3.2",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "dotenv": "^18.0.10",

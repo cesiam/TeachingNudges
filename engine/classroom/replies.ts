@@ -1,32 +1,34 @@
 import type { StudentType } from '../types';
+import type { ReplyStudent } from '../answers';
 
 export interface Turn { speaker: 'teacher' | 'student'; text: string }
 
-/** Asks the server for this student's answer. Falls back to a scripted line, so a student always responds. */
+/** Asks the server for this student's answer from the scenario's answer bank. Falls back to a scripted line, so a student always responds. */
 export async function askStudent(req: {
-  name: string; type: StudentType | null; persona: string; problem: string; history: Turn[]; said: string; with?: string[];
-  /** What this student needs help with right now, if anything. The model then says whether the teacher helped. */
-  need?: string;
-}, fallback?: (said: string, turn: number) => string): Promise<{ text: string; scripted: boolean; progress?: boolean }> {
+  scenario: string; type: StudentType | null; student: ReplyStudent | null; history: Turn[]; said: string;
+  /** Whether this student's need has been met, so they have moved past their first idea. */
+  progressed?: boolean;
+}, fallback?: (said: string, turn: number) => string): Promise<{ text: string; scripted: boolean }> {
+  const studentSaid = req.history.filter((t) => t.speaker === 'student').map((t) => t.text);
   try {
     const res = await fetch('/api/reply', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(req),
-      signal: AbortSignal.timeout(25_000),
+      body: JSON.stringify({ scenario: req.scenario, student: req.student, progressed: !!req.progressed, said: req.said, studentSaid }),
+      signal: AbortSignal.timeout(15_000),
     });
     if (res.ok) {
-      const { reply, progress } = await res.json();
-      if (typeof reply === 'string' && reply.trim()) return { text: reply.trim(), scripted: false, progress: typeof progress === 'boolean' ? progress : undefined };
+      const { reply } = await res.json();
+      if (typeof reply === 'string' && reply.trim()) return { text: reply.trim(), scripted: false };
     }
   } catch { /* Server down, offline or slow: use a scripted line below. */ }
-  const turn = req.history.filter((t) => t.speaker === 'student').length;
+  const turn = studentSaid.length;
   return { text: fallback?.(req.said, turn) ?? scripted(req.type, req.said, turn), scripted: true };
 }
 
 const QUESTION = /\?\s*$|^(what|why|how|can|could|would|do|does|did|is|are|will|which|where|when|who|tell|show|explain)\b/i;
 
-/** Lines a student falls back on when the model can't answer and the scenario has none. */
+/** Lines a student falls back on when the server can't answer and the scenario has none. */
 type ScriptedLines = Record<StudentType, { asked: string[]; told: string[] }>;
 
 const GENERIC: ScriptedLines = {

@@ -128,7 +128,7 @@ const SHAPES: [RegExp, string, number][] = [
   [/\bheptagons?\b/, 'Heptagons', 7], [/\boctagons?\b/, 'Octagons', 8],
 ];
 /** A row of regular s-gons sharing one side has perimeter (s - 2)n + 2: worked out the way a student would say it. */
-function shapeReply(said: string): string | null {
+export function shapeReply(said: string): string | null {
   const hit = SHAPES.find(([re]) => has(said, re));
   if (!hit) return null;
   const [, name, sides] = hit;

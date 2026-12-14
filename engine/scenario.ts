@@ -51,7 +51,7 @@ export interface Situation {
   who: StudentType[] | 'pair' | 'class';
   /** Patterns (regular expressions) in what a teacher says that address this need. */
   nudge: string[];
-  /** What the student says when a nudge lands, if the model can't answer. */
+  /** What the student says when a nudge lands. */
   progress: string;
   /** Met only by a way in the student isn't already using (the student is stuck in their own representation). */
   freshWay?: boolean;
@@ -104,7 +104,7 @@ export interface Scenario {
 
   /** Draws one page of work. Background students use type 'background'. */
   drawWorksheet(ctx: CanvasRenderingContext2D, width: number, height: number, page: WorksheetPage): void;
-  /** Who a focal student is and what is on their page, sent to the server so they can answer the teacher. */
+  /** Who a focal student is and what is on their page, in words. */
   personaNotes?(type: StudentType, misconceptionId: string | null, method?: string | null): string;
   /** The needs that can come up in class. Scenarios without them play without needs or rewards. */
   situations?: Situation[];
@@ -112,9 +112,9 @@ export interface Scenario {
   representations?: Representation[];
   /** A pattern for words that hand a student the answer. Those never count as a nudge. */
   givesAnswer?: string;
-  /** What a student says if the model can't answer: a reply to what the teacher said, in that student's voice. */
-  /** When a nudge lands and the model can't answer: the student's step forward, following what the teacher said. */
+  /** When a nudge lands: the student's step forward, following what the teacher said. */
   progressReply?(situationId: string, said: string, fallback: string): string;
+  /** A keyword-based reply in that student's voice, for when the server can't answer. */
   fallbackReply?(student: { type: StudentType; misconceptionId: string | null; method: string | null }, said: string, turn: number): string;
   /** Milestone 5: the strategy's own teacher moves, shown beside talking. */
   TeacherMoves?: ComponentType<DebriefProps & { studentId: string }>;
